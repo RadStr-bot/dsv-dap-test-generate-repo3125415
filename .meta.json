@@ -1,0 +1,19 @@
+{
+  "iri": "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d",
+  "projectIri": "ef07dfe7-1fcb-4a33-81af-6e4d65c283d1",
+  "types": [
+    "http://dataspecer.com/resources/local/package"
+  ],
+  "userMetadata": {
+    "label": {
+      "en": "Data Specification Vocabulary - Default Application Profile (DSV-DAP)"
+    },
+    "description": {},
+    "importedFromUrl": "https://mff-uk.github.io/data-specification-vocabulary/dsv-dap/",
+    "documentBaseUrl": "https://mff-uk.github.io/data-specification-vocabulary/dsv-dap/"
+  },
+  "metadata": {},
+  "_version": 1,
+  "_exportVersion": 2,
+  "_exportedBy": "http://localhost:3100"
+}

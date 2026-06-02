@@ -1,0 +1,2608 @@
+{
+  "modelId": "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/profile",
+  "modelAlias": "Data Specification Vocabulary - Default Application Profile (DSV-DAP)",
+  "entities": {
+    "https://w3id.org/dsv-dap#ResourceDescriptor": {
+      "iri": "ResourceDescriptor",
+      "tags": [
+        "https://w3id.org/dsv/class-role#supportive"
+      ],
+      "id": "https://w3id.org/dsv-dap#ResourceDescriptor",
+      "type": [
+        "class-profile"
+      ],
+      "profiling": [
+        "http://www.w3.org/ns/adms#AssetDistribution",
+        "http://www.w3.org/ns/dx/prof/ResourceDescriptor"
+      ],
+      "usageNote": {},
+      "usageNoteFromProfiled": null,
+      "externalDocumentationUrl": null,
+      "name": {},
+      "nameFromProfiled": "http://www.w3.org/ns/dx/prof/ResourceDescriptor",
+      "nameProperty": "http://www.w3.org/2004/02/skos/core#prefLabel",
+      "description": {},
+      "descriptionFromProfiled": "http://www.w3.org/ns/dx/prof/ResourceDescriptor",
+      "descriptionProperty": "http://www.w3.org/2004/02/skos/core#definition"
+    },
+    "https://w3id.org/dsv-dap#TermProfile": {
+      "iri": "TermProfile",
+      "tags": [
+        "https://w3id.org/dsv/class-role#main"
+      ],
+      "id": "https://w3id.org/dsv-dap#TermProfile",
+      "type": [
+        "class-profile"
+      ],
+      "profiling": [
+        "https://w3id.org/dsv#TermProfile"
+      ],
+      "usageNote": {},
+      "usageNoteFromProfiled": null,
+      "externalDocumentationUrl": null,
+      "name": {},
+      "nameFromProfiled": "https://w3id.org/dsv#TermProfile",
+      "nameProperty": "http://www.w3.org/2004/02/skos/core#prefLabel",
+      "description": {},
+      "descriptionFromProfiled": "https://w3id.org/dsv#TermProfile",
+      "descriptionProperty": "http://www.w3.org/2004/02/skos/core#definition"
+    },
+    "https://dataspecer.com/semantic-models/generalization?fromIri=https://w3id.org/dsv-dap#TermProfile&toIri=https://w3id.org/dsv-dap#Term": {
+      "id": "https://dataspecer.com/semantic-models/generalization?fromIri=https://w3id.org/dsv-dap#TermProfile&toIri=https://w3id.org/dsv-dap#Term",
+      "type": [
+        "generalization"
+      ],
+      "iri": null,
+      "child": "https://w3id.org/dsv-dap#TermProfile",
+      "parent": "https://w3id.org/dsv-dap#Term"
+    },
+    "https://w3id.org/dsv-dap#ClassProfile": {
+      "iri": "ClassProfile",
+      "tags": [
+        "https://w3id.org/dsv/class-role#main"
+      ],
+      "id": "https://w3id.org/dsv-dap#ClassProfile",
+      "type": [
+        "class-profile"
+      ],
+      "profiling": [
+        "https://w3id.org/dsv#ClassProfile"
+      ],
+      "usageNote": {},
+      "usageNoteFromProfiled": null,
+      "externalDocumentationUrl": null,
+      "name": {},
+      "nameFromProfiled": "https://w3id.org/dsv#ClassProfile",
+      "nameProperty": "http://www.w3.org/2004/02/skos/core#prefLabel",
+      "description": {},
+      "descriptionFromProfiled": "https://w3id.org/dsv#ClassProfile",
+      "descriptionProperty": "http://www.w3.org/2004/02/skos/core#definition"
+    },
+    "https://dataspecer.com/semantic-models/generalization?fromIri=https://w3id.org/dsv-dap#ClassProfile&toIri=https://w3id.org/dsv-dap#TermProfile": {
+      "id": "https://dataspecer.com/semantic-models/generalization?fromIri=https://w3id.org/dsv-dap#ClassProfile&toIri=https://w3id.org/dsv-dap#TermProfile",
+      "type": [
+        "generalization"
+      ],
+      "iri": null,
+      "child": "https://w3id.org/dsv-dap#ClassProfile",
+      "parent": "https://w3id.org/dsv-dap#TermProfile"
+    },
+    "https://w3id.org/dsv-dap#PropertyProfile": {
+      "iri": "PropertyProfile",
+      "tags": [
+        "https://w3id.org/dsv/class-role#main"
+      ],
+      "id": "https://w3id.org/dsv-dap#PropertyProfile",
+      "type": [
+        "class-profile"
+      ],
+      "profiling": [
+        "https://w3id.org/dsv#PropertyProfile"
+      ],
+      "usageNote": {},
+      "usageNoteFromProfiled": null,
+      "externalDocumentationUrl": null,
+      "name": {},
+      "nameFromProfiled": "https://w3id.org/dsv#PropertyProfile",
+      "nameProperty": "http://www.w3.org/2004/02/skos/core#prefLabel",
+      "description": {},
+      "descriptionFromProfiled": "https://w3id.org/dsv#PropertyProfile",
+      "descriptionProperty": "http://www.w3.org/2004/02/skos/core#definition"
+    },
+    "https://dataspecer.com/semantic-models/generalization?fromIri=https://w3id.org/dsv-dap#PropertyProfile&toIri=https://w3id.org/dsv-dap#TermProfile": {
+      "id": "https://dataspecer.com/semantic-models/generalization?fromIri=https://w3id.org/dsv-dap#PropertyProfile&toIri=https://w3id.org/dsv-dap#TermProfile",
+      "type": [
+        "generalization"
+      ],
+      "iri": null,
+      "child": "https://w3id.org/dsv-dap#PropertyProfile",
+      "parent": "https://w3id.org/dsv-dap#TermProfile"
+    },
+    "https://w3id.org/dsv-dap#ObjectPropertyProfile": {
+      "iri": "ObjectPropertyProfile",
+      "tags": [
+        "https://w3id.org/dsv/class-role#main"
+      ],
+      "id": "https://w3id.org/dsv-dap#ObjectPropertyProfile",
+      "type": [
+        "class-profile"
+      ],
+      "profiling": [
+        "https://w3id.org/dsv#ObjectPropertyProfile"
+      ],
+      "usageNote": {},
+      "usageNoteFromProfiled": null,
+      "externalDocumentationUrl": null,
+      "name": {},
+      "nameFromProfiled": "https://w3id.org/dsv#ObjectPropertyProfile",
+      "nameProperty": "http://www.w3.org/2004/02/skos/core#prefLabel",
+      "description": {},
+      "descriptionFromProfiled": "https://w3id.org/dsv#ObjectPropertyProfile",
+      "descriptionProperty": "http://www.w3.org/2004/02/skos/core#definition"
+    },
+    "https://dataspecer.com/semantic-models/generalization?fromIri=https://w3id.org/dsv-dap#ObjectPropertyProfile&toIri=https://w3id.org/dsv-dap#PropertyProfile": {
+      "id": "https://dataspecer.com/semantic-models/generalization?fromIri=https://w3id.org/dsv-dap#ObjectPropertyProfile&toIri=https://w3id.org/dsv-dap#PropertyProfile",
+      "type": [
+        "generalization"
+      ],
+      "iri": null,
+      "child": "https://w3id.org/dsv-dap#ObjectPropertyProfile",
+      "parent": "https://w3id.org/dsv-dap#PropertyProfile"
+    },
+    "https://w3id.org/dsv-dap#DatatypePropertyProfile": {
+      "iri": "DatatypePropertyProfile",
+      "tags": [
+        "https://w3id.org/dsv/class-role#main"
+      ],
+      "id": "https://w3id.org/dsv-dap#DatatypePropertyProfile",
+      "type": [
+        "class-profile"
+      ],
+      "profiling": [
+        "https://w3id.org/dsv#DatatypePropertyProfile"
+      ],
+      "usageNote": {},
+      "usageNoteFromProfiled": null,
+      "externalDocumentationUrl": null,
+      "name": {},
+      "nameFromProfiled": "https://w3id.org/dsv#DatatypePropertyProfile",
+      "nameProperty": "http://www.w3.org/2004/02/skos/core#prefLabel",
+      "description": {},
+      "descriptionFromProfiled": "https://w3id.org/dsv#DatatypePropertyProfile",
+      "descriptionProperty": "http://www.w3.org/2004/02/skos/core#definition"
+    },
+    "https://dataspecer.com/semantic-models/generalization?fromIri=https://w3id.org/dsv-dap#DatatypePropertyProfile&toIri=https://w3id.org/dsv-dap#PropertyProfile": {
+      "id": "https://dataspecer.com/semantic-models/generalization?fromIri=https://w3id.org/dsv-dap#DatatypePropertyProfile&toIri=https://w3id.org/dsv-dap#PropertyProfile",
+      "type": [
+        "generalization"
+      ],
+      "iri": null,
+      "child": "https://w3id.org/dsv-dap#DatatypePropertyProfile",
+      "parent": "https://w3id.org/dsv-dap#PropertyProfile"
+    },
+    "https://w3id.org/dsv-dap#PropertyValueReuse": {
+      "iri": "PropertyValueReuse",
+      "tags": [
+        "https://w3id.org/dsv/class-role#main"
+      ],
+      "id": "https://w3id.org/dsv-dap#PropertyValueReuse",
+      "type": [
+        "class-profile"
+      ],
+      "profiling": [
+        "https://w3id.org/dsv#PropertyValueReuse"
+      ],
+      "usageNote": {},
+      "usageNoteFromProfiled": null,
+      "externalDocumentationUrl": null,
+      "name": {},
+      "nameFromProfiled": "https://w3id.org/dsv#PropertyValueReuse",
+      "nameProperty": "http://www.w3.org/2004/02/skos/core#prefLabel",
+      "description": {},
+      "descriptionFromProfiled": "https://w3id.org/dsv#PropertyValueReuse",
+      "descriptionProperty": "http://www.w3.org/2004/02/skos/core#definition"
+    },
+    "https://w3id.org/dsv-dap#Term": {
+      "iri": "Term",
+      "tags": [
+        "https://w3id.org/dsv/class-role#supportive"
+      ],
+      "id": "https://w3id.org/dsv-dap#Term",
+      "type": [
+        "class-profile"
+      ],
+      "profiling": [
+        "http://www.w3.org/2000/01/rdf-schema#Resource"
+      ],
+      "usageNote": {
+        "en": "In the context of DSV, Term is used as a common denominator for Classes, Properties and their profiles."
+      },
+      "usageNoteFromProfiled": null,
+      "externalDocumentationUrl": null,
+      "name": {
+        "en": "Term"
+      },
+      "nameFromProfiled": null,
+      "nameProperty": null,
+      "description": {},
+      "descriptionFromProfiled": "http://www.w3.org/2000/01/rdf-schema#Resource",
+      "descriptionProperty": "http://www.w3.org/2004/02/skos/core#definition"
+    },
+    "https://w3id.org/dsv-dap#Property": {
+      "iri": "Property",
+      "tags": [
+        "https://w3id.org/dsv/class-role#supportive"
+      ],
+      "id": "https://w3id.org/dsv-dap#Property",
+      "type": [
+        "class-profile"
+      ],
+      "profiling": [
+        "http://www.w3.org/1999/02/22-rdf-syntax-ns#Property"
+      ],
+      "usageNote": {},
+      "usageNoteFromProfiled": null,
+      "externalDocumentationUrl": null,
+      "name": {},
+      "nameFromProfiled": "http://www.w3.org/1999/02/22-rdf-syntax-ns#Property",
+      "nameProperty": "http://www.w3.org/2004/02/skos/core#prefLabel",
+      "description": {},
+      "descriptionFromProfiled": "http://www.w3.org/1999/02/22-rdf-syntax-ns#Property",
+      "descriptionProperty": "http://www.w3.org/2004/02/skos/core#definition"
+    },
+    "https://dataspecer.com/semantic-models/generalization?fromIri=https://w3id.org/dsv-dap#Property&toIri=https://w3id.org/dsv-dap#Term": {
+      "id": "https://dataspecer.com/semantic-models/generalization?fromIri=https://w3id.org/dsv-dap#Property&toIri=https://w3id.org/dsv-dap#Term",
+      "type": [
+        "generalization"
+      ],
+      "iri": null,
+      "child": "https://w3id.org/dsv-dap#Property",
+      "parent": "https://w3id.org/dsv-dap#Term"
+    },
+    "https://w3id.org/dsv-dap#Class": {
+      "iri": "Class",
+      "tags": [
+        "https://w3id.org/dsv/class-role#supportive"
+      ],
+      "id": "https://w3id.org/dsv-dap#Class",
+      "type": [
+        "class-profile"
+      ],
+      "profiling": [
+        "http://www.w3.org/2000/01/rdf-schema#Class",
+        "http://www.w3.org/2002/07/owl#Class"
+      ],
+      "usageNote": {},
+      "usageNoteFromProfiled": null,
+      "externalDocumentationUrl": null,
+      "name": {},
+      "nameFromProfiled": "http://www.w3.org/2000/01/rdf-schema#Class",
+      "nameProperty": "http://www.w3.org/2004/02/skos/core#prefLabel",
+      "description": {},
+      "descriptionFromProfiled": "http://www.w3.org/2000/01/rdf-schema#Class",
+      "descriptionProperty": "http://www.w3.org/2004/02/skos/core#definition"
+    },
+    "https://dataspecer.com/semantic-models/generalization?fromIri=https://w3id.org/dsv-dap#Class&toIri=https://w3id.org/dsv-dap#Term": {
+      "id": "https://dataspecer.com/semantic-models/generalization?fromIri=https://w3id.org/dsv-dap#Class&toIri=https://w3id.org/dsv-dap#Term",
+      "type": [
+        "generalization"
+      ],
+      "iri": null,
+      "child": "https://w3id.org/dsv-dap#Class",
+      "parent": "https://w3id.org/dsv-dap#Term"
+    },
+    "https://w3id.org/dsv-dap#InvalidTermProfile": {
+      "iri": "InvalidTermProfile",
+      "tags": [
+        "https://w3id.org/dsv/class-role#main"
+      ],
+      "id": "https://w3id.org/dsv-dap#InvalidTermProfile",
+      "type": [
+        "class-profile"
+      ],
+      "profiling": [
+        "https://w3id.org/dsv#InvalidTermProfile"
+      ],
+      "usageNote": {},
+      "usageNoteFromProfiled": null,
+      "externalDocumentationUrl": null,
+      "name": {
+        "cs": "Nevalidní profil",
+        "en": "Invalid Term Profile"
+      },
+      "nameFromProfiled": null,
+      "nameProperty": null,
+      "description": {},
+      "descriptionFromProfiled": "https://w3id.org/dsv#InvalidTermProfile",
+      "descriptionProperty": "http://www.w3.org/2004/02/skos/core#definition"
+    },
+    "https://dataspecer.com/semantic-models/generalization?fromIri=https://w3id.org/dsv-dap#InvalidTermProfile&toIri=https://w3id.org/dsv-dap#TermProfile": {
+      "id": "https://dataspecer.com/semantic-models/generalization?fromIri=https://w3id.org/dsv-dap#InvalidTermProfile&toIri=https://w3id.org/dsv-dap#TermProfile",
+      "type": [
+        "generalization"
+      ],
+      "iri": null,
+      "child": "https://w3id.org/dsv-dap#InvalidTermProfile",
+      "parent": "https://w3id.org/dsv-dap#TermProfile"
+    },
+    "https://w3id.org/dsv-dap#Datatype": {
+      "iri": "Datatype",
+      "tags": [
+        "https://w3id.org/dsv/class-role#supportive"
+      ],
+      "id": "https://w3id.org/dsv-dap#Datatype",
+      "type": [
+        "class-profile"
+      ],
+      "profiling": [
+        "http://www.w3.org/2000/01/rdf-schema#Datatype"
+      ],
+      "usageNote": {},
+      "usageNoteFromProfiled": null,
+      "externalDocumentationUrl": null,
+      "name": {},
+      "nameFromProfiled": "http://www.w3.org/2000/01/rdf-schema#Datatype",
+      "nameProperty": "http://www.w3.org/2004/02/skos/core#prefLabel",
+      "description": {},
+      "descriptionFromProfiled": "http://www.w3.org/2000/01/rdf-schema#Datatype",
+      "descriptionProperty": "http://www.w3.org/2004/02/skos/core#definition"
+    },
+    "https://w3id.org/dsv-dap#Vocabulary": {
+      "iri": "Vocabulary",
+      "tags": [
+        "https://w3id.org/dsv/class-role#main"
+      ],
+      "id": "https://w3id.org/dsv-dap#Vocabulary",
+      "type": [
+        "class-profile"
+      ],
+      "profiling": [
+        "http://www.w3.org/ns/dx/prof/Profile",
+        "http://www.w3.org/2002/07/owl#Ontology"
+      ],
+      "usageNote": {},
+      "usageNoteFromProfiled": null,
+      "externalDocumentationUrl": null,
+      "name": {
+        "en": "Vocabulary"
+      },
+      "nameFromProfiled": null,
+      "nameProperty": null,
+      "description": {
+        "en": "Vocabulary contains definitions of classes, properties and their relations, possibly to classes and properties from other vocabularies."
+      },
+      "descriptionFromProfiled": null,
+      "descriptionProperty": null
+    },
+    "https://dataspecer.com/semantic-models/generalization?fromIri=https://w3id.org/dsv-dap#Vocabulary&toIri=https://w3id.org/dsv-dap#SemanticDataSpecification": {
+      "id": "https://dataspecer.com/semantic-models/generalization?fromIri=https://w3id.org/dsv-dap#Vocabulary&toIri=https://w3id.org/dsv-dap#SemanticDataSpecification",
+      "type": [
+        "generalization"
+      ],
+      "iri": null,
+      "child": "https://w3id.org/dsv-dap#Vocabulary",
+      "parent": "https://w3id.org/dsv-dap#SemanticDataSpecification"
+    },
+    "https://w3id.org/dsv-dap#ApplicationProfile": {
+      "iri": "ApplicationProfile",
+      "tags": [
+        "https://w3id.org/dsv/class-role#main"
+      ],
+      "id": "https://w3id.org/dsv-dap#ApplicationProfile",
+      "type": [
+        "class-profile"
+      ],
+      "profiling": [
+        "http://www.w3.org/ns/dx/prof/Profile",
+        "https://w3id.org/dsv#ApplicationProfile"
+      ],
+      "usageNote": {},
+      "usageNoteFromProfiled": null,
+      "externalDocumentationUrl": null,
+      "name": {},
+      "nameFromProfiled": "https://w3id.org/dsv#ApplicationProfile",
+      "nameProperty": "http://www.w3.org/2004/02/skos/core#prefLabel",
+      "description": {},
+      "descriptionFromProfiled": "https://w3id.org/dsv#ApplicationProfile",
+      "descriptionProperty": "http://www.w3.org/2004/02/skos/core#definition"
+    },
+    "https://dataspecer.com/semantic-models/generalization?fromIri=https://w3id.org/dsv-dap#ApplicationProfile&toIri=https://w3id.org/dsv-dap#SemanticDataSpecification": {
+      "id": "https://dataspecer.com/semantic-models/generalization?fromIri=https://w3id.org/dsv-dap#ApplicationProfile&toIri=https://w3id.org/dsv-dap#SemanticDataSpecification",
+      "type": [
+        "generalization"
+      ],
+      "iri": null,
+      "child": "https://w3id.org/dsv-dap#ApplicationProfile",
+      "parent": "https://w3id.org/dsv-dap#SemanticDataSpecification"
+    },
+    "https://w3id.org/dsv-dap#ApplicationProfileSpecificationDocument": {
+      "iri": "ApplicationProfileSpecificationDocument",
+      "tags": [
+        "https://w3id.org/dsv/class-role#main"
+      ],
+      "id": "https://w3id.org/dsv-dap#ApplicationProfileSpecificationDocument",
+      "type": [
+        "class-profile"
+      ],
+      "profiling": [
+        "http://www.w3.org/ns/dx/prof/ResourceDescriptor",
+        "https://w3id.org/dsv#ApplicationProfileSpecificationDocument",
+        "http://www.w3.org/ns/adms#AssetDistribution"
+      ],
+      "usageNote": {},
+      "usageNoteFromProfiled": null,
+      "externalDocumentationUrl": null,
+      "name": {},
+      "nameFromProfiled": "https://w3id.org/dsv#ApplicationProfileSpecificationDocument",
+      "nameProperty": "http://www.w3.org/2004/02/skos/core#prefLabel",
+      "description": {},
+      "descriptionFromProfiled": "https://w3id.org/dsv#ApplicationProfileSpecificationDocument",
+      "descriptionProperty": "http://www.w3.org/2004/02/skos/core#definition"
+    },
+    "https://dataspecer.com/semantic-models/generalization?fromIri=https://w3id.org/dsv-dap#ApplicationProfileSpecificationDocument&toIri=https://w3id.org/dsv-dap#ResourceDescriptor": {
+      "id": "https://dataspecer.com/semantic-models/generalization?fromIri=https://w3id.org/dsv-dap#ApplicationProfileSpecificationDocument&toIri=https://w3id.org/dsv-dap#ResourceDescriptor",
+      "type": [
+        "generalization"
+      ],
+      "iri": null,
+      "child": "https://w3id.org/dsv-dap#ApplicationProfileSpecificationDocument",
+      "parent": "https://w3id.org/dsv-dap#ResourceDescriptor"
+    },
+    "https://dataspecer.com/semantic-models/generalization?fromIri=https://w3id.org/dsv-dap#ApplicationProfileSpecificationDocument&toIri=https://w3id.org/dsv-dap#DataSpecificationDocument": {
+      "id": "https://dataspecer.com/semantic-models/generalization?fromIri=https://w3id.org/dsv-dap#ApplicationProfileSpecificationDocument&toIri=https://w3id.org/dsv-dap#DataSpecificationDocument",
+      "type": [
+        "generalization"
+      ],
+      "iri": null,
+      "child": "https://w3id.org/dsv-dap#ApplicationProfileSpecificationDocument",
+      "parent": "https://w3id.org/dsv-dap#DataSpecificationDocument"
+    },
+    "https://w3id.org/dsv-dap#VocabularySpecificationDocument": {
+      "iri": "VocabularySpecificationDocument",
+      "tags": [
+        "https://w3id.org/dsv/class-role#main"
+      ],
+      "id": "https://w3id.org/dsv-dap#VocabularySpecificationDocument",
+      "type": [
+        "class-profile"
+      ],
+      "profiling": [
+        "http://www.w3.org/ns/dx/prof/ResourceDescriptor",
+        "https://w3id.org/dsv#VocabularySpecificationDocument",
+        "http://www.w3.org/ns/adms#AssetDistribution"
+      ],
+      "usageNote": {},
+      "usageNoteFromProfiled": null,
+      "externalDocumentationUrl": null,
+      "name": {},
+      "nameFromProfiled": "https://w3id.org/dsv#VocabularySpecificationDocument",
+      "nameProperty": "http://www.w3.org/2004/02/skos/core#prefLabel",
+      "description": {},
+      "descriptionFromProfiled": "https://w3id.org/dsv#VocabularySpecificationDocument",
+      "descriptionProperty": "http://www.w3.org/2004/02/skos/core#definition"
+    },
+    "https://dataspecer.com/semantic-models/generalization?fromIri=https://w3id.org/dsv-dap#VocabularySpecificationDocument&toIri=https://w3id.org/dsv-dap#ResourceDescriptor": {
+      "id": "https://dataspecer.com/semantic-models/generalization?fromIri=https://w3id.org/dsv-dap#VocabularySpecificationDocument&toIri=https://w3id.org/dsv-dap#ResourceDescriptor",
+      "type": [
+        "generalization"
+      ],
+      "iri": null,
+      "child": "https://w3id.org/dsv-dap#VocabularySpecificationDocument",
+      "parent": "https://w3id.org/dsv-dap#ResourceDescriptor"
+    },
+    "https://dataspecer.com/semantic-models/generalization?fromIri=https://w3id.org/dsv-dap#VocabularySpecificationDocument&toIri=https://w3id.org/dsv-dap#DataSpecificationDocument": {
+      "id": "https://dataspecer.com/semantic-models/generalization?fromIri=https://w3id.org/dsv-dap#VocabularySpecificationDocument&toIri=https://w3id.org/dsv-dap#DataSpecificationDocument",
+      "type": [
+        "generalization"
+      ],
+      "iri": null,
+      "child": "https://w3id.org/dsv-dap#VocabularySpecificationDocument",
+      "parent": "https://w3id.org/dsv-dap#DataSpecificationDocument"
+    },
+    "https://w3id.org/dsv-dap#DataSpecificationDocument": {
+      "iri": "DataSpecificationDocument",
+      "tags": [
+        "https://w3id.org/dsv/class-role#main"
+      ],
+      "id": "https://w3id.org/dsv-dap#DataSpecificationDocument",
+      "type": [
+        "class-profile"
+      ],
+      "profiling": [
+        "http://www.w3.org/ns/dx/prof/ResourceDescriptor"
+      ],
+      "usageNote": {},
+      "usageNoteFromProfiled": null,
+      "externalDocumentationUrl": null,
+      "name": {
+        "en": "Data Specification Document"
+      },
+      "nameFromProfiled": null,
+      "nameProperty": null,
+      "description": {
+        "en": "A human-readable Data Specification Document."
+      },
+      "descriptionFromProfiled": null,
+      "descriptionProperty": null
+    },
+    "https://w3id.org/dsv-dap#SemanticDataSpecification": {
+      "iri": "SemanticDataSpecification",
+      "tags": [
+        "https://w3id.org/dsv/class-role#main"
+      ],
+      "id": "https://w3id.org/dsv-dap#SemanticDataSpecification",
+      "type": [
+        "class-profile"
+      ],
+      "profiling": [
+        "http://www.w3.org/ns/dx/prof/Profile"
+      ],
+      "usageNote": {},
+      "usageNoteFromProfiled": null,
+      "externalDocumentationUrl": null,
+      "name": {
+        "en": "Semantic Data Specification"
+      },
+      "nameFromProfiled": null,
+      "nameProperty": null,
+      "description": {},
+      "descriptionFromProfiled": "http://www.w3.org/ns/dx/prof/Profile",
+      "descriptionProperty": "http://www.w3.org/2004/02/skos/core#definition"
+    },
+    "https://w3id.org/dsv-dap#ResourceRole": {
+      "iri": "ResourceRole",
+      "tags": [
+        "https://w3id.org/dsv/class-role#supportive"
+      ],
+      "id": "https://w3id.org/dsv-dap#ResourceRole",
+      "type": [
+        "class-profile"
+      ],
+      "profiling": [
+        "http://www.w3.org/ns/dx/prof/ResourceRole"
+      ],
+      "usageNote": {},
+      "usageNoteFromProfiled": null,
+      "externalDocumentationUrl": null,
+      "name": {},
+      "nameFromProfiled": "http://www.w3.org/ns/dx/prof/ResourceRole",
+      "nameProperty": "http://www.w3.org/2004/02/skos/core#prefLabel",
+      "description": {},
+      "descriptionFromProfiled": "http://www.w3.org/ns/dx/prof/ResourceRole",
+      "descriptionProperty": "http://www.w3.org/2004/02/skos/core#definition"
+    },
+    "https://w3id.org/dsv-dap#ClassRole": {
+      "iri": "ClassRole",
+      "tags": [
+        "https://w3id.org/dsv/class-role#supportive"
+      ],
+      "id": "https://w3id.org/dsv-dap#ClassRole",
+      "type": [
+        "class-profile"
+      ],
+      "profiling": [
+        "http://www.w3.org/2004/02/skos/core#Concept"
+      ],
+      "usageNote": {},
+      "usageNoteFromProfiled": null,
+      "externalDocumentationUrl": null,
+      "name": {
+        "en": "Class Role"
+      },
+      "nameFromProfiled": null,
+      "nameProperty": null,
+      "description": {
+        "en": "Class Role, e.g. Mandatory or Supportive."
+      },
+      "descriptionFromProfiled": null,
+      "descriptionProperty": null
+    },
+    "https://w3id.org/dsv-dap#RequirementLevel": {
+      "iri": "RequirementLevel",
+      "tags": [
+        "https://w3id.org/dsv/class-role#supportive"
+      ],
+      "id": "https://w3id.org/dsv-dap#RequirementLevel",
+      "type": [
+        "class-profile"
+      ],
+      "profiling": [
+        "http://www.w3.org/2004/02/skos/core#Concept"
+      ],
+      "usageNote": {},
+      "usageNoteFromProfiled": null,
+      "externalDocumentationUrl": null,
+      "name": {
+        "en": "Requirement Level"
+      },
+      "nameFromProfiled": null,
+      "nameProperty": null,
+      "description": {
+        "en": "Requirement Level of a property profile."
+      },
+      "descriptionFromProfiled": null,
+      "descriptionProperty": null
+    },
+    "https://w3id.org/dsv-dap#Cardinality": {
+      "iri": "Cardinality",
+      "tags": [
+        "https://w3id.org/dsv/class-role#supportive"
+      ],
+      "id": "https://w3id.org/dsv-dap#Cardinality",
+      "type": [
+        "class-profile"
+      ],
+      "profiling": [
+        "http://www.w3.org/2004/02/skos/core#Concept"
+      ],
+      "usageNote": {},
+      "usageNoteFromProfiled": null,
+      "externalDocumentationUrl": null,
+      "name": {
+        "en": "Cardinality"
+      },
+      "nameFromProfiled": null,
+      "nameProperty": null,
+      "description": {
+        "en": "Cardinality, e.g. 0..* or 1..1"
+      },
+      "descriptionFromProfiled": null,
+      "descriptionProperty": null
+    },
+    "https://w3id.org/dsv-dap#Format": {
+      "iri": "Format",
+      "tags": [
+        "https://w3id.org/dsv/class-role#supportive"
+      ],
+      "id": "https://w3id.org/dsv-dap#Format",
+      "type": [
+        "class-profile"
+      ],
+      "profiling": [
+        "http://www.w3.org/2004/02/skos/core#Concept"
+      ],
+      "usageNote": {
+        "en": "The file format, physical medium, or dimensions of the resource."
+      },
+      "usageNoteFromProfiled": null,
+      "externalDocumentationUrl": null,
+      "name": {
+        "en": "Format"
+      },
+      "nameFromProfiled": null,
+      "nameProperty": null,
+      "description": {
+        "en": "An idea or notion; a unit of thought."
+      },
+      "descriptionFromProfiled": null,
+      "descriptionProperty": null
+    },
+    "https://w3id.org/dsv-dap#ObjectProperty": {
+      "iri": "ObjectProperty",
+      "tags": [
+        "https://w3id.org/dsv/class-role#main"
+      ],
+      "id": "https://w3id.org/dsv-dap#ObjectProperty",
+      "type": [
+        "class-profile"
+      ],
+      "profiling": [
+        "http://www.w3.org/2002/07/owl#ObjectProperty"
+      ],
+      "usageNote": {},
+      "usageNoteFromProfiled": null,
+      "externalDocumentationUrl": null,
+      "name": {},
+      "nameFromProfiled": "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "nameProperty": "http://www.w3.org/2004/02/skos/core#prefLabel",
+      "description": {},
+      "descriptionFromProfiled": "http://www.w3.org/2002/07/owl#ObjectProperty",
+      "descriptionProperty": "http://www.w3.org/2004/02/skos/core#definition"
+    },
+    "https://dataspecer.com/semantic-models/generalization?fromIri=https://w3id.org/dsv-dap#ObjectProperty&toIri=https://w3id.org/dsv-dap#Property": {
+      "id": "https://dataspecer.com/semantic-models/generalization?fromIri=https://w3id.org/dsv-dap#ObjectProperty&toIri=https://w3id.org/dsv-dap#Property",
+      "type": [
+        "generalization"
+      ],
+      "iri": null,
+      "child": "https://w3id.org/dsv-dap#ObjectProperty",
+      "parent": "https://w3id.org/dsv-dap#Property"
+    },
+    "https://w3id.org/dsv-dap#DatatypeProperty": {
+      "iri": "DatatypeProperty",
+      "tags": [
+        "https://w3id.org/dsv/class-role#main"
+      ],
+      "id": "https://w3id.org/dsv-dap#DatatypeProperty",
+      "type": [
+        "class-profile"
+      ],
+      "profiling": [
+        "http://www.w3.org/2002/07/owl#DatatypeProperty"
+      ],
+      "usageNote": {},
+      "usageNoteFromProfiled": null,
+      "externalDocumentationUrl": null,
+      "name": {},
+      "nameFromProfiled": "http://www.w3.org/2002/07/owl#DatatypeProperty",
+      "nameProperty": "http://www.w3.org/2004/02/skos/core#prefLabel",
+      "description": {},
+      "descriptionFromProfiled": "http://www.w3.org/2002/07/owl#DatatypeProperty",
+      "descriptionProperty": "http://www.w3.org/2004/02/skos/core#definition"
+    },
+    "https://dataspecer.com/semantic-models/generalization?fromIri=https://w3id.org/dsv-dap#DatatypeProperty&toIri=https://w3id.org/dsv-dap#Property": {
+      "id": "https://dataspecer.com/semantic-models/generalization?fromIri=https://w3id.org/dsv-dap#DatatypeProperty&toIri=https://w3id.org/dsv-dap#Property",
+      "type": [
+        "generalization"
+      ],
+      "iri": null,
+      "child": "https://w3id.org/dsv-dap#DatatypeProperty",
+      "parent": "https://w3id.org/dsv-dap#Property"
+    },
+    "https://w3id.org/dsv-dap#TermProfile.preferredLabel": {
+      "ends": [
+        {
+          "iri": null,
+          "concept": "https://w3id.org/dsv-dap#TermProfile",
+          "cardinality": null,
+          "tags": [],
+          "name": {},
+          "nameFromProfiled": null,
+          "nameProperty": null,
+          "description": {},
+          "descriptionFromProfiled": null,
+          "descriptionProperty": null,
+          "profiling": [],
+          "usageNote": {},
+          "usageNoteFromProfiled": null,
+          "externalDocumentationUrl": null
+        },
+        {
+          "iri": "https://w3id.org/dsv-dap#TermProfile.preferredLabel",
+          "concept": "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString",
+          "cardinality": [
+            0,
+            null
+          ],
+          "tags": [],
+          "name": {},
+          "nameFromProfiled": "http://www.w3.org/2004/02/skos/core#prefLabel#attribute",
+          "nameProperty": "http://www.w3.org/2004/02/skos/core#prefLabel",
+          "description": {
+            "en": "Preferred label of this profile."
+          },
+          "descriptionFromProfiled": null,
+          "descriptionProperty": null,
+          "profiling": [
+            "http://www.w3.org/2004/02/skos/core#prefLabel#attribute"
+          ],
+          "usageNote": {},
+          "usageNoteFromProfiled": null,
+          "externalDocumentationUrl": null
+        }
+      ],
+      "id": "https://w3id.org/dsv-dap#TermProfile.preferredLabel",
+      "type": [
+        "relationship-profile"
+      ]
+    },
+    "https://w3id.org/dsv-dap#TermProfile.definition": {
+      "ends": [
+        {
+          "iri": null,
+          "concept": "https://w3id.org/dsv-dap#TermProfile",
+          "cardinality": null,
+          "tags": [],
+          "name": {},
+          "nameFromProfiled": null,
+          "nameProperty": null,
+          "description": {},
+          "descriptionFromProfiled": null,
+          "descriptionProperty": null,
+          "profiling": [],
+          "usageNote": {},
+          "usageNoteFromProfiled": null,
+          "externalDocumentationUrl": null
+        },
+        {
+          "iri": "https://w3id.org/dsv-dap#TermProfile.definition",
+          "concept": "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString",
+          "cardinality": [
+            0,
+            null
+          ],
+          "tags": [],
+          "name": {},
+          "nameFromProfiled": "http://www.w3.org/2004/02/skos/core#definition#attribute",
+          "nameProperty": "http://www.w3.org/2004/02/skos/core#prefLabel",
+          "description": {
+            "en": "Definition of this profile."
+          },
+          "descriptionFromProfiled": null,
+          "descriptionProperty": null,
+          "profiling": [
+            "http://www.w3.org/2004/02/skos/core#definition#attribute"
+          ],
+          "usageNote": {},
+          "usageNoteFromProfiled": null,
+          "externalDocumentationUrl": null
+        }
+      ],
+      "id": "https://w3id.org/dsv-dap#TermProfile.definition",
+      "type": [
+        "relationship-profile"
+      ]
+    },
+    "https://w3id.org/dsv-dap#TermProfile.usageNote": {
+      "ends": [
+        {
+          "iri": null,
+          "concept": "https://w3id.org/dsv-dap#TermProfile",
+          "cardinality": null,
+          "tags": [],
+          "name": {},
+          "nameFromProfiled": null,
+          "nameProperty": null,
+          "description": {},
+          "descriptionFromProfiled": null,
+          "descriptionProperty": null,
+          "profiling": [],
+          "usageNote": {},
+          "usageNoteFromProfiled": null,
+          "externalDocumentationUrl": null
+        },
+        {
+          "iri": "https://w3id.org/dsv-dap#TermProfile.usageNote",
+          "concept": "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString",
+          "cardinality": [
+            0,
+            null
+          ],
+          "tags": [],
+          "name": {
+            "en": "usage note"
+          },
+          "nameFromProfiled": null,
+          "nameProperty": null,
+          "description": {
+            "en": "Usage note of this profile."
+          },
+          "descriptionFromProfiled": null,
+          "descriptionProperty": null,
+          "profiling": [
+            "http://www.w3.org/2004/02/skos/core#scopeNote#attribute"
+          ],
+          "usageNote": {},
+          "usageNoteFromProfiled": null,
+          "externalDocumentationUrl": null
+        }
+      ],
+      "id": "https://w3id.org/dsv-dap#TermProfile.usageNote",
+      "type": [
+        "relationship-profile"
+      ]
+    },
+    "https://w3id.org/dsv-dap#DataSpecificationDocument.title": {
+      "ends": [
+        {
+          "iri": null,
+          "concept": "https://w3id.org/dsv-dap#DataSpecificationDocument",
+          "cardinality": null,
+          "tags": [],
+          "name": {},
+          "nameFromProfiled": null,
+          "nameProperty": null,
+          "description": {},
+          "descriptionFromProfiled": null,
+          "descriptionProperty": null,
+          "profiling": [],
+          "usageNote": {},
+          "usageNoteFromProfiled": null,
+          "externalDocumentationUrl": null
+        },
+        {
+          "iri": "https://w3id.org/dsv-dap#DataSpecificationDocument.title",
+          "concept": "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString",
+          "cardinality": [
+            1,
+            null
+          ],
+          "tags": [],
+          "name": {
+            "en": "title"
+          },
+          "nameFromProfiled": null,
+          "nameProperty": null,
+          "description": {
+            "en": "A name given to the Data Specification Document."
+          },
+          "descriptionFromProfiled": null,
+          "descriptionProperty": null,
+          "profiling": [
+            "http://purl.org/dc/terms/title"
+          ],
+          "usageNote": {},
+          "usageNoteFromProfiled": null,
+          "externalDocumentationUrl": null
+        }
+      ],
+      "id": "https://w3id.org/dsv-dap#DataSpecificationDocument.title",
+      "type": [
+        "relationship-profile"
+      ]
+    },
+    "https://w3id.org/dsv-dap#DataSpecificationDocument.description": {
+      "ends": [
+        {
+          "iri": null,
+          "concept": "https://w3id.org/dsv-dap#DataSpecificationDocument",
+          "cardinality": null,
+          "tags": [],
+          "name": {},
+          "nameFromProfiled": null,
+          "nameProperty": null,
+          "description": {},
+          "descriptionFromProfiled": null,
+          "descriptionProperty": null,
+          "profiling": [],
+          "usageNote": {},
+          "usageNoteFromProfiled": null,
+          "externalDocumentationUrl": null
+        },
+        {
+          "iri": "https://w3id.org/dsv-dap#DataSpecificationDocument.description",
+          "concept": "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString",
+          "cardinality": [
+            0,
+            null
+          ],
+          "tags": [],
+          "name": {
+            "en": "description"
+          },
+          "nameFromProfiled": null,
+          "nameProperty": null,
+          "description": {
+            "en": "An account of the Data Specification Document."
+          },
+          "descriptionFromProfiled": null,
+          "descriptionProperty": null,
+          "profiling": [
+            "http://purl.org/dc/terms/description#attribute"
+          ],
+          "usageNote": {},
+          "usageNoteFromProfiled": null,
+          "externalDocumentationUrl": null
+        }
+      ],
+      "id": "https://w3id.org/dsv-dap#DataSpecificationDocument.description",
+      "type": [
+        "relationship-profile"
+      ]
+    },
+    "https://w3id.org/dsv-dap#SemanticDataSpecification.title": {
+      "ends": [
+        {
+          "iri": null,
+          "concept": "https://w3id.org/dsv-dap#SemanticDataSpecification",
+          "cardinality": null,
+          "tags": [],
+          "name": {},
+          "nameFromProfiled": null,
+          "nameProperty": null,
+          "description": {},
+          "descriptionFromProfiled": null,
+          "descriptionProperty": null,
+          "profiling": [],
+          "usageNote": {},
+          "usageNoteFromProfiled": null,
+          "externalDocumentationUrl": null
+        },
+        {
+          "iri": "https://w3id.org/dsv-dap#SemanticDataSpecification.title",
+          "concept": "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString",
+          "cardinality": [
+            1,
+            null
+          ],
+          "tags": [],
+          "name": {
+            "en": "title"
+          },
+          "nameFromProfiled": null,
+          "nameProperty": null,
+          "description": {
+            "en": "A name given to the Semantic Data Specification."
+          },
+          "descriptionFromProfiled": null,
+          "descriptionProperty": null,
+          "profiling": [
+            "http://purl.org/dc/terms/title"
+          ],
+          "usageNote": {},
+          "usageNoteFromProfiled": null,
+          "externalDocumentationUrl": null
+        }
+      ],
+      "id": "https://w3id.org/dsv-dap#SemanticDataSpecification.title",
+      "type": [
+        "relationship-profile"
+      ]
+    },
+    "https://w3id.org/dsv-dap#SemanticDataSpecification.description": {
+      "ends": [
+        {
+          "iri": null,
+          "concept": "https://w3id.org/dsv-dap#SemanticDataSpecification",
+          "cardinality": null,
+          "tags": [],
+          "name": {},
+          "nameFromProfiled": null,
+          "nameProperty": null,
+          "description": {},
+          "descriptionFromProfiled": null,
+          "descriptionProperty": null,
+          "profiling": [],
+          "usageNote": {},
+          "usageNoteFromProfiled": null,
+          "externalDocumentationUrl": null
+        },
+        {
+          "iri": "https://w3id.org/dsv-dap#SemanticDataSpecification.description",
+          "concept": "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString",
+          "cardinality": [
+            0,
+            null
+          ],
+          "tags": [],
+          "name": {
+            "en": "description"
+          },
+          "nameFromProfiled": null,
+          "nameProperty": null,
+          "description": {
+            "en": "An account of the Semantic Data Specification."
+          },
+          "descriptionFromProfiled": null,
+          "descriptionProperty": null,
+          "profiling": [
+            "http://purl.org/dc/terms/description#attribute"
+          ],
+          "usageNote": {},
+          "usageNoteFromProfiled": null,
+          "externalDocumentationUrl": null
+        }
+      ],
+      "id": "https://w3id.org/dsv-dap#SemanticDataSpecification.description",
+      "type": [
+        "relationship-profile"
+      ]
+    },
+    "https://w3id.org/dsv-dap#SemanticDataSpecification.hasToken": {
+      "ends": [
+        {
+          "iri": null,
+          "concept": "https://w3id.org/dsv-dap#SemanticDataSpecification",
+          "cardinality": null,
+          "tags": [],
+          "name": {},
+          "nameFromProfiled": null,
+          "nameProperty": null,
+          "description": {},
+          "descriptionFromProfiled": null,
+          "descriptionProperty": null,
+          "profiling": [],
+          "usageNote": {},
+          "usageNoteFromProfiled": null,
+          "externalDocumentationUrl": null
+        },
+        {
+          "iri": "https://w3id.org/dsv-dap#SemanticDataSpecification.hasToken",
+          "concept": "http://www.w3.org/2001/XMLSchema#token",
+          "cardinality": [
+            0,
+            1
+          ],
+          "tags": [],
+          "name": {},
+          "nameFromProfiled": "http://www.w3.org/ns/dx/prof/hasToken",
+          "nameProperty": "http://www.w3.org/2004/02/skos/core#prefLabel",
+          "description": {},
+          "descriptionFromProfiled": "http://www.w3.org/ns/dx/prof/hasToken",
+          "descriptionProperty": "http://www.w3.org/2004/02/skos/core#definition",
+          "profiling": [
+            "http://www.w3.org/ns/dx/prof/hasToken"
+          ],
+          "usageNote": {
+            "en": "Used to store the preferred prefix, e.g., registered at prefix.cc."
+          },
+          "usageNoteFromProfiled": null,
+          "externalDocumentationUrl": null
+        }
+      ],
+      "id": "https://w3id.org/dsv-dap#SemanticDataSpecification.hasToken",
+      "type": [
+        "relationship-profile"
+      ]
+    },
+    "https://w3id.org/dsv-dap#Term.label": {
+      "ends": [
+        {
+          "iri": null,
+          "concept": "https://w3id.org/dsv-dap#Term",
+          "cardinality": null,
+          "tags": [],
+          "name": {},
+          "nameFromProfiled": null,
+          "nameProperty": null,
+          "description": {},
+          "descriptionFromProfiled": null,
+          "descriptionProperty": null,
+          "profiling": [],
+          "usageNote": {},
+          "usageNoteFromProfiled": null,
+          "externalDocumentationUrl": null
+        },
+        {
+          "iri": "https://w3id.org/dsv-dap#Term.label",
+          "concept": "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString",
+          "cardinality": [
+            1,
+            null
+          ],
+          "tags": [],
+          "name": {},
+          "nameFromProfiled": "http://www.w3.org/2000/01/rdf-schema#label",
+          "nameProperty": "http://www.w3.org/2004/02/skos/core#prefLabel",
+          "description": {},
+          "descriptionFromProfiled": "http://www.w3.org/2000/01/rdf-schema#label",
+          "descriptionProperty": "http://www.w3.org/2004/02/skos/core#definition",
+          "profiling": [
+            "http://www.w3.org/2000/01/rdf-schema#label"
+          ],
+          "usageNote": {},
+          "usageNoteFromProfiled": null,
+          "externalDocumentationUrl": null
+        }
+      ],
+      "id": "https://w3id.org/dsv-dap#Term.label",
+      "type": [
+        "relationship-profile"
+      ]
+    },
+    "https://w3id.org/dsv-dap#Term.definition": {
+      "ends": [
+        {
+          "iri": null,
+          "concept": "https://w3id.org/dsv-dap#Term",
+          "cardinality": null,
+          "tags": [],
+          "name": {},
+          "nameFromProfiled": null,
+          "nameProperty": null,
+          "description": {},
+          "descriptionFromProfiled": null,
+          "descriptionProperty": null,
+          "profiling": [],
+          "usageNote": {},
+          "usageNoteFromProfiled": null,
+          "externalDocumentationUrl": null
+        },
+        {
+          "iri": "https://w3id.org/dsv-dap#Term.definition",
+          "concept": "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString",
+          "cardinality": [
+            0,
+            null
+          ],
+          "tags": [],
+          "name": {
+            "en": "definition"
+          },
+          "nameFromProfiled": null,
+          "nameProperty": null,
+          "description": {
+            "en": "A definition of the subject resource."
+          },
+          "descriptionFromProfiled": null,
+          "descriptionProperty": null,
+          "profiling": [
+            "http://www.w3.org/2000/01/rdf-schema#comment"
+          ],
+          "usageNote": {},
+          "usageNoteFromProfiled": null,
+          "externalDocumentationUrl": null
+        }
+      ],
+      "id": "https://w3id.org/dsv-dap#Term.definition",
+      "type": [
+        "relationship-profile"
+      ]
+    },
+    "https://w3id.org/dsv-dap#Term.isdefinedby": {
+      "ends": [
+        {
+          "iri": null,
+          "concept": "https://w3id.org/dsv-dap#Term",
+          "cardinality": null,
+          "tags": [],
+          "name": {},
+          "nameFromProfiled": null,
+          "nameProperty": null,
+          "description": {},
+          "descriptionFromProfiled": null,
+          "descriptionProperty": null,
+          "profiling": [],
+          "usageNote": {},
+          "usageNoteFromProfiled": null,
+          "externalDocumentationUrl": null
+        },
+        {
+          "iri": "https://w3id.org/dsv-dap#Term.isdefinedby",
+          "concept": "https://w3id.org/dsv-dap#Vocabulary",
+          "cardinality": [
+            1,
+            1
+          ],
+          "tags": [],
+          "name": {
+            "en": "is defined by"
+          },
+          "nameFromProfiled": null,
+          "nameProperty": null,
+          "description": {},
+          "descriptionFromProfiled": "http://www.w3.org/2000/01/rdf-schema#isDefinedBy",
+          "descriptionProperty": "http://www.w3.org/2004/02/skos/core#definition",
+          "profiling": [
+            "http://www.w3.org/2000/01/rdf-schema#isDefinedBy"
+          ],
+          "usageNote": {},
+          "usageNoteFromProfiled": null,
+          "externalDocumentationUrl": null
+        }
+      ],
+      "id": "https://w3id.org/dsv-dap#Term.isdefinedby",
+      "type": [
+        "relationship-profile"
+      ]
+    },
+    "https://w3id.org/dsv-dap#PropertyProfile.profiledProperty": {
+      "ends": [
+        {
+          "iri": null,
+          "concept": "https://w3id.org/dsv-dap#PropertyProfile",
+          "cardinality": null,
+          "tags": [],
+          "name": {},
+          "nameFromProfiled": null,
+          "nameProperty": null,
+          "description": {},
+          "descriptionFromProfiled": null,
+          "descriptionProperty": null,
+          "profiling": [],
+          "usageNote": {},
+          "usageNoteFromProfiled": null,
+          "externalDocumentationUrl": null
+        },
+        {
+          "iri": "https://w3id.org/dsv-dap#PropertyProfile.profiledProperty",
+          "concept": "https://w3id.org/dsv-dap#Property",
+          "cardinality": [
+            1,
+            1
+          ],
+          "tags": [],
+          "name": {},
+          "nameFromProfiled": "https://w3id.org/dsv#property",
+          "nameProperty": "http://www.w3.org/2004/02/skos/core#prefLabel",
+          "description": {},
+          "descriptionFromProfiled": "https://w3id.org/dsv#property",
+          "descriptionProperty": "http://www.w3.org/2004/02/skos/core#definition",
+          "profiling": [
+            "https://w3id.org/dsv#property"
+          ],
+          "usageNote": {},
+          "usageNoteFromProfiled": null,
+          "externalDocumentationUrl": null
+        }
+      ],
+      "id": "https://w3id.org/dsv-dap#PropertyProfile.profiledProperty",
+      "type": [
+        "relationship-profile"
+      ]
+    },
+    "https://w3id.org/dsv-dap#DatatypePropertyProfile.datatype": {
+      "ends": [
+        {
+          "iri": null,
+          "concept": "https://w3id.org/dsv-dap#DatatypePropertyProfile",
+          "cardinality": null,
+          "tags": [],
+          "name": {},
+          "nameFromProfiled": null,
+          "nameProperty": null,
+          "description": {},
+          "descriptionFromProfiled": null,
+          "descriptionProperty": null,
+          "profiling": [],
+          "usageNote": {},
+          "usageNoteFromProfiled": null,
+          "externalDocumentationUrl": null
+        },
+        {
+          "iri": "https://w3id.org/dsv-dap#DatatypePropertyProfile.datatype",
+          "concept": "https://w3id.org/dsv-dap#Datatype",
+          "cardinality": [
+            1,
+            1
+          ],
+          "tags": [],
+          "name": {},
+          "nameFromProfiled": "https://w3id.org/dsv#datatype",
+          "nameProperty": "http://www.w3.org/2004/02/skos/core#prefLabel",
+          "description": {
+            "en": "Datatype used with this Datatype property profile."
+          },
+          "descriptionFromProfiled": null,
+          "descriptionProperty": null,
+          "profiling": [
+            "https://w3id.org/dsv#datatype"
+          ],
+          "usageNote": {},
+          "usageNoteFromProfiled": null,
+          "externalDocumentationUrl": null
+        }
+      ],
+      "id": "https://w3id.org/dsv-dap#DatatypePropertyProfile.datatype",
+      "type": [
+        "relationship-profile"
+      ]
+    },
+    "https://w3id.org/dsv-dap#ObjectPropertyProfile.range": {
+      "ends": [
+        {
+          "iri": null,
+          "concept": "https://w3id.org/dsv-dap#ObjectPropertyProfile",
+          "cardinality": null,
+          "tags": [],
+          "name": {},
+          "nameFromProfiled": null,
+          "nameProperty": null,
+          "description": {},
+          "descriptionFromProfiled": null,
+          "descriptionProperty": null,
+          "profiling": [],
+          "usageNote": {},
+          "usageNoteFromProfiled": null,
+          "externalDocumentationUrl": null
+        },
+        {
+          "iri": "https://w3id.org/dsv-dap#ObjectPropertyProfile.range",
+          "concept": "https://w3id.org/dsv-dap#ClassProfile",
+          "cardinality": [
+            1,
+            1
+          ],
+          "tags": [],
+          "name": {},
+          "nameFromProfiled": "https://w3id.org/dsv#range",
+          "nameProperty": "http://www.w3.org/2004/02/skos/core#prefLabel",
+          "description": {},
+          "descriptionFromProfiled": "https://w3id.org/dsv#range",
+          "descriptionProperty": "http://www.w3.org/2004/02/skos/core#definition",
+          "profiling": [
+            "https://w3id.org/dsv#range"
+          ],
+          "usageNote": {},
+          "usageNoteFromProfiled": null,
+          "externalDocumentationUrl": null
+        }
+      ],
+      "id": "https://w3id.org/dsv-dap#ObjectPropertyProfile.range",
+      "type": [
+        "relationship-profile"
+      ]
+    },
+    "https://w3id.org/dsv-dap#PropertyProfile.domain": {
+      "ends": [
+        {
+          "iri": null,
+          "concept": "https://w3id.org/dsv-dap#PropertyProfile",
+          "cardinality": null,
+          "tags": [],
+          "name": {},
+          "nameFromProfiled": null,
+          "nameProperty": null,
+          "description": {},
+          "descriptionFromProfiled": null,
+          "descriptionProperty": null,
+          "profiling": [],
+          "usageNote": {},
+          "usageNoteFromProfiled": null,
+          "externalDocumentationUrl": null
+        },
+        {
+          "iri": "https://w3id.org/dsv-dap#PropertyProfile.domain",
+          "concept": "https://w3id.org/dsv-dap#ClassProfile",
+          "cardinality": [
+            1,
+            1
+          ],
+          "tags": [],
+          "name": {},
+          "nameFromProfiled": "https://w3id.org/dsv#domain",
+          "nameProperty": "http://www.w3.org/2004/02/skos/core#prefLabel",
+          "description": {},
+          "descriptionFromProfiled": "https://w3id.org/dsv#domain",
+          "descriptionProperty": "http://www.w3.org/2004/02/skos/core#definition",
+          "profiling": [
+            "https://w3id.org/dsv#domain"
+          ],
+          "usageNote": {},
+          "usageNoteFromProfiled": null,
+          "externalDocumentationUrl": null
+        }
+      ],
+      "id": "https://w3id.org/dsv-dap#PropertyProfile.domain",
+      "type": [
+        "relationship-profile"
+      ]
+    },
+    "https://w3id.org/dsv-dap#PropertyValueReuse.reusedFromResource": {
+      "ends": [
+        {
+          "iri": null,
+          "concept": "https://w3id.org/dsv-dap#PropertyValueReuse",
+          "cardinality": null,
+          "tags": [],
+          "name": {},
+          "nameFromProfiled": null,
+          "nameProperty": null,
+          "description": {},
+          "descriptionFromProfiled": null,
+          "descriptionProperty": null,
+          "profiling": [],
+          "usageNote": {},
+          "usageNoteFromProfiled": null,
+          "externalDocumentationUrl": null
+        },
+        {
+          "iri": "https://w3id.org/dsv-dap#PropertyValueReuse.reusedFromResource",
+          "concept": "https://w3id.org/dsv-dap#Term",
+          "cardinality": [
+            1,
+            1
+          ],
+          "tags": [],
+          "name": {},
+          "nameFromProfiled": "https://w3id.org/dsv#reusedFromResource",
+          "nameProperty": "http://www.w3.org/2004/02/skos/core#prefLabel",
+          "description": {},
+          "descriptionFromProfiled": "https://w3id.org/dsv#reusedFromResource",
+          "descriptionProperty": "http://www.w3.org/2004/02/skos/core#definition",
+          "profiling": [
+            "https://w3id.org/dsv#reusedFromResource"
+          ],
+          "usageNote": {},
+          "usageNoteFromProfiled": null,
+          "externalDocumentationUrl": null
+        }
+      ],
+      "id": "https://w3id.org/dsv-dap#PropertyValueReuse.reusedFromResource",
+      "type": [
+        "relationship-profile"
+      ]
+    },
+    "https://w3id.org/dsv-dap#PropertyValueReuse.reusedProperty": {
+      "ends": [
+        {
+          "iri": null,
+          "concept": "https://w3id.org/dsv-dap#PropertyValueReuse",
+          "cardinality": null,
+          "tags": [],
+          "name": {},
+          "nameFromProfiled": null,
+          "nameProperty": null,
+          "description": {},
+          "descriptionFromProfiled": null,
+          "descriptionProperty": null,
+          "profiling": [],
+          "usageNote": {},
+          "usageNoteFromProfiled": null,
+          "externalDocumentationUrl": null
+        },
+        {
+          "iri": "https://w3id.org/dsv-dap#PropertyValueReuse.reusedProperty",
+          "concept": "https://w3id.org/dsv-dap#Property",
+          "cardinality": [
+            1,
+            1
+          ],
+          "tags": [],
+          "name": {},
+          "nameFromProfiled": "https://w3id.org/dsv#reusedProperty",
+          "nameProperty": "http://www.w3.org/2004/02/skos/core#prefLabel",
+          "description": {},
+          "descriptionFromProfiled": "https://w3id.org/dsv#reusedProperty",
+          "descriptionProperty": "http://www.w3.org/2004/02/skos/core#definition",
+          "profiling": [
+            "https://w3id.org/dsv#reusedProperty"
+          ],
+          "usageNote": {},
+          "usageNoteFromProfiled": null,
+          "externalDocumentationUrl": null
+        }
+      ],
+      "id": "https://w3id.org/dsv-dap#PropertyValueReuse.reusedProperty",
+      "type": [
+        "relationship-profile"
+      ]
+    },
+    "https://w3id.org/dsv-dap#TermProfile.reusesPropertyValue": {
+      "ends": [
+        {
+          "iri": null,
+          "concept": "https://w3id.org/dsv-dap#TermProfile",
+          "cardinality": null,
+          "tags": [],
+          "name": {},
+          "nameFromProfiled": null,
+          "nameProperty": null,
+          "description": {},
+          "descriptionFromProfiled": null,
+          "descriptionProperty": null,
+          "profiling": [],
+          "usageNote": {},
+          "usageNoteFromProfiled": null,
+          "externalDocumentationUrl": null
+        },
+        {
+          "iri": "https://w3id.org/dsv-dap#TermProfile.reusesPropertyValue",
+          "concept": "https://w3id.org/dsv-dap#PropertyValueReuse",
+          "cardinality": [
+            0,
+            null
+          ],
+          "tags": [],
+          "name": {},
+          "nameFromProfiled": "https://w3id.org/dsv#reusesPropertyValue",
+          "nameProperty": "http://www.w3.org/2004/02/skos/core#prefLabel",
+          "description": {},
+          "descriptionFromProfiled": "https://w3id.org/dsv#reusesPropertyValue",
+          "descriptionProperty": "http://www.w3.org/2004/02/skos/core#definition",
+          "profiling": [
+            "https://w3id.org/dsv#reusesPropertyValue"
+          ],
+          "usageNote": {},
+          "usageNoteFromProfiled": null,
+          "externalDocumentationUrl": null
+        }
+      ],
+      "id": "https://w3id.org/dsv-dap#TermProfile.reusesPropertyValue",
+      "type": [
+        "relationship-profile"
+      ]
+    },
+    "https://w3id.org/dsv-dap#TermProfile.isPartOf": {
+      "ends": [
+        {
+          "iri": null,
+          "concept": "https://w3id.org/dsv-dap#TermProfile",
+          "cardinality": null,
+          "tags": [],
+          "name": {},
+          "nameFromProfiled": null,
+          "nameProperty": null,
+          "description": {},
+          "descriptionFromProfiled": null,
+          "descriptionProperty": null,
+          "profiling": [],
+          "usageNote": {},
+          "usageNoteFromProfiled": null,
+          "externalDocumentationUrl": null
+        },
+        {
+          "iri": "https://w3id.org/dsv-dap#TermProfile.isPartOf",
+          "concept": "https://w3id.org/dsv-dap#ApplicationProfile",
+          "cardinality": [
+            1,
+            1
+          ],
+          "tags": [],
+          "name": {
+            "en": "is part of"
+          },
+          "nameFromProfiled": null,
+          "nameProperty": null,
+          "description": {},
+          "descriptionFromProfiled": "http://purl.org/dc/terms/isPartOf",
+          "descriptionProperty": "http://www.w3.org/2004/02/skos/core#definition",
+          "profiling": [
+            "http://purl.org/dc/terms/isPartOf"
+          ],
+          "usageNote": {},
+          "usageNoteFromProfiled": null,
+          "externalDocumentationUrl": null
+        }
+      ],
+      "id": "https://w3id.org/dsv-dap#TermProfile.isPartOf",
+      "type": [
+        "relationship-profile"
+      ]
+    },
+    "https://w3id.org/dsv-dap#TermProfile.specializes": {
+      "ends": [
+        {
+          "iri": null,
+          "concept": "https://w3id.org/dsv-dap#TermProfile",
+          "cardinality": null,
+          "tags": [],
+          "name": {},
+          "nameFromProfiled": null,
+          "nameProperty": null,
+          "description": {},
+          "descriptionFromProfiled": null,
+          "descriptionProperty": null,
+          "profiling": [],
+          "usageNote": {},
+          "usageNoteFromProfiled": null,
+          "externalDocumentationUrl": null
+        },
+        {
+          "iri": "https://w3id.org/dsv-dap#TermProfile.specializes",
+          "concept": "https://w3id.org/dsv-dap#TermProfile",
+          "cardinality": [
+            0,
+            null
+          ],
+          "tags": [],
+          "name": {},
+          "nameFromProfiled": "https://w3id.org/dsv#specializes",
+          "nameProperty": "http://www.w3.org/2004/02/skos/core#prefLabel",
+          "description": {},
+          "descriptionFromProfiled": "https://w3id.org/dsv#specializes",
+          "descriptionProperty": "http://www.w3.org/2004/02/skos/core#definition",
+          "profiling": [
+            "https://w3id.org/dsv#specializes"
+          ],
+          "usageNote": {},
+          "usageNoteFromProfiled": null,
+          "externalDocumentationUrl": null
+        }
+      ],
+      "id": "https://w3id.org/dsv-dap#TermProfile.specializes",
+      "type": [
+        "relationship-profile"
+      ]
+    },
+    "https://w3id.org/dsv-dap#ClassProfile.profiledClass": {
+      "ends": [
+        {
+          "iri": null,
+          "concept": "https://w3id.org/dsv-dap#ClassProfile",
+          "cardinality": null,
+          "tags": [],
+          "name": {},
+          "nameFromProfiled": null,
+          "nameProperty": null,
+          "description": {},
+          "descriptionFromProfiled": null,
+          "descriptionProperty": null,
+          "profiling": [],
+          "usageNote": {},
+          "usageNoteFromProfiled": null,
+          "externalDocumentationUrl": null
+        },
+        {
+          "iri": "https://w3id.org/dsv-dap#ClassProfile.profiledClass",
+          "concept": "https://w3id.org/dsv-dap#Class",
+          "cardinality": [
+            1,
+            1
+          ],
+          "tags": [],
+          "name": {},
+          "nameFromProfiled": "https://w3id.org/dsv#class",
+          "nameProperty": "http://www.w3.org/2004/02/skos/core#prefLabel",
+          "description": {},
+          "descriptionFromProfiled": "https://w3id.org/dsv#class",
+          "descriptionProperty": "http://www.w3.org/2004/02/skos/core#definition",
+          "profiling": [
+            "https://w3id.org/dsv#class"
+          ],
+          "usageNote": {},
+          "usageNoteFromProfiled": null,
+          "externalDocumentationUrl": null
+        }
+      ],
+      "id": "https://w3id.org/dsv-dap#ClassProfile.profiledClass",
+      "type": [
+        "relationship-profile"
+      ]
+    },
+    "https://w3id.org/dsv-dap#TermProfile.profileOf": {
+      "ends": [
+        {
+          "iri": null,
+          "concept": "https://w3id.org/dsv-dap#TermProfile",
+          "cardinality": null,
+          "tags": [],
+          "name": {},
+          "nameFromProfiled": null,
+          "nameProperty": null,
+          "description": {},
+          "descriptionFromProfiled": null,
+          "descriptionProperty": null,
+          "profiling": [],
+          "usageNote": {},
+          "usageNoteFromProfiled": null,
+          "externalDocumentationUrl": null
+        },
+        {
+          "iri": "https://w3id.org/dsv-dap#TermProfile.profileOf",
+          "concept": "https://w3id.org/dsv-dap#TermProfile",
+          "cardinality": [
+            0,
+            null
+          ],
+          "tags": [],
+          "name": {},
+          "nameFromProfiled": "https://w3id.org/dsv#profileOf",
+          "nameProperty": "http://www.w3.org/2004/02/skos/core#prefLabel",
+          "description": {},
+          "descriptionFromProfiled": "https://w3id.org/dsv#profileOf",
+          "descriptionProperty": "http://www.w3.org/2004/02/skos/core#definition",
+          "profiling": [
+            "https://w3id.org/dsv#profileOf"
+          ],
+          "usageNote": {},
+          "usageNoteFromProfiled": null,
+          "externalDocumentationUrl": null
+        }
+      ],
+      "id": "https://w3id.org/dsv-dap#TermProfile.profileOf",
+      "type": [
+        "relationship-profile"
+      ]
+    },
+    "https://w3id.org/dsv-dap#PropertyProfile.cardinality": {
+      "ends": [
+        {
+          "iri": null,
+          "concept": "https://w3id.org/dsv-dap#PropertyProfile",
+          "cardinality": null,
+          "tags": [],
+          "name": {},
+          "nameFromProfiled": null,
+          "nameProperty": null,
+          "description": {},
+          "descriptionFromProfiled": null,
+          "descriptionProperty": null,
+          "profiling": [],
+          "usageNote": {},
+          "usageNoteFromProfiled": null,
+          "externalDocumentationUrl": null
+        },
+        {
+          "iri": "https://w3id.org/dsv-dap#PropertyProfile.cardinality",
+          "concept": "https://w3id.org/dsv-dap#Cardinality",
+          "cardinality": [
+            0,
+            1
+          ],
+          "tags": [],
+          "name": {},
+          "nameFromProfiled": "https://w3id.org/dsv#cardinality",
+          "nameProperty": "http://www.w3.org/2004/02/skos/core#prefLabel",
+          "description": {},
+          "descriptionFromProfiled": "https://w3id.org/dsv#cardinality",
+          "descriptionProperty": "http://www.w3.org/2004/02/skos/core#definition",
+          "profiling": [
+            "https://w3id.org/dsv#cardinality"
+          ],
+          "usageNote": {},
+          "usageNoteFromProfiled": null,
+          "externalDocumentationUrl": null
+        }
+      ],
+      "id": "https://w3id.org/dsv-dap#PropertyProfile.cardinality",
+      "type": [
+        "relationship-profile"
+      ]
+    },
+    "https://w3id.org/dsv-dap#ClassProfile.classRole": {
+      "ends": [
+        {
+          "iri": null,
+          "concept": "https://w3id.org/dsv-dap#ClassProfile",
+          "cardinality": null,
+          "tags": [],
+          "name": {},
+          "nameFromProfiled": null,
+          "nameProperty": null,
+          "description": {},
+          "descriptionFromProfiled": null,
+          "descriptionProperty": null,
+          "profiling": [],
+          "usageNote": {},
+          "usageNoteFromProfiled": null,
+          "externalDocumentationUrl": null
+        },
+        {
+          "iri": "https://w3id.org/dsv-dap#ClassProfile.classRole",
+          "concept": "https://w3id.org/dsv-dap#ClassRole",
+          "cardinality": [
+            0,
+            null
+          ],
+          "tags": [],
+          "name": {},
+          "nameFromProfiled": "https://w3id.org/dsv#classRole",
+          "nameProperty": "http://www.w3.org/2004/02/skos/core#prefLabel",
+          "description": {},
+          "descriptionFromProfiled": "https://w3id.org/dsv#classRole",
+          "descriptionProperty": "http://www.w3.org/2004/02/skos/core#definition",
+          "profiling": [
+            "https://w3id.org/dsv#classRole"
+          ],
+          "usageNote": {},
+          "usageNoteFromProfiled": null,
+          "externalDocumentationUrl": null
+        }
+      ],
+      "id": "https://w3id.org/dsv-dap#ClassProfile.classRole",
+      "type": [
+        "relationship-profile"
+      ]
+    },
+    "https://w3id.org/dsv-dap#PropertyProfile.requirementLevel": {
+      "ends": [
+        {
+          "iri": null,
+          "concept": "https://w3id.org/dsv-dap#PropertyProfile",
+          "cardinality": null,
+          "tags": [],
+          "name": {},
+          "nameFromProfiled": null,
+          "nameProperty": null,
+          "description": {},
+          "descriptionFromProfiled": null,
+          "descriptionProperty": null,
+          "profiling": [],
+          "usageNote": {},
+          "usageNoteFromProfiled": null,
+          "externalDocumentationUrl": null
+        },
+        {
+          "iri": "https://w3id.org/dsv-dap#PropertyProfile.requirementLevel",
+          "concept": "https://w3id.org/dsv-dap#RequirementLevel",
+          "cardinality": [
+            0,
+            1
+          ],
+          "tags": [],
+          "name": {},
+          "nameFromProfiled": "https://w3id.org/dsv#requirementLevel",
+          "nameProperty": "http://www.w3.org/2004/02/skos/core#prefLabel",
+          "description": {},
+          "descriptionFromProfiled": "https://w3id.org/dsv#requirementLevel",
+          "descriptionProperty": "http://www.w3.org/2004/02/skos/core#definition",
+          "profiling": [
+            "https://w3id.org/dsv#requirementLevel"
+          ],
+          "usageNote": {},
+          "usageNoteFromProfiled": null,
+          "externalDocumentationUrl": null
+        }
+      ],
+      "id": "https://w3id.org/dsv-dap#PropertyProfile.requirementLevel",
+      "type": [
+        "relationship-profile"
+      ]
+    },
+    "https://w3id.org/dsv-dap#ApplicationProfile.hasSpecification": {
+      "ends": [
+        {
+          "iri": null,
+          "concept": "https://w3id.org/dsv-dap#ApplicationProfile",
+          "cardinality": null,
+          "tags": [],
+          "name": {},
+          "nameFromProfiled": null,
+          "nameProperty": null,
+          "description": {},
+          "descriptionFromProfiled": null,
+          "descriptionProperty": null,
+          "profiling": [],
+          "usageNote": {},
+          "usageNoteFromProfiled": null,
+          "externalDocumentationUrl": null
+        },
+        {
+          "iri": "https://w3id.org/dsv-dap#ApplicationProfile.hasSpecification",
+          "concept": "https://w3id.org/dsv-dap#ApplicationProfileSpecificationDocument",
+          "cardinality": [
+            1,
+            null
+          ],
+          "tags": [],
+          "name": {
+            "en": "has specification"
+          },
+          "nameFromProfiled": null,
+          "nameProperty": null,
+          "description": {},
+          "descriptionFromProfiled": "http://www.w3.org/ns/dx/prof/hasResource",
+          "descriptionProperty": "http://www.w3.org/2004/02/skos/core#definition",
+          "profiling": [
+            "http://www.w3.org/ns/dx/prof/hasResource"
+          ],
+          "usageNote": {},
+          "usageNoteFromProfiled": null,
+          "externalDocumentationUrl": null
+        }
+      ],
+      "id": "https://w3id.org/dsv-dap#ApplicationProfile.hasSpecification",
+      "type": [
+        "relationship-profile"
+      ]
+    },
+    "https://dataspecer.com/semantic-models/generalization?fromIri=https://w3id.org/dsv-dap#ApplicationProfile.hasSpecification&toIri=https://w3id.org/dsv-dap#SemanticDataSpecification.hasResource": {
+      "id": "https://dataspecer.com/semantic-models/generalization?fromIri=https://w3id.org/dsv-dap#ApplicationProfile.hasSpecification&toIri=https://w3id.org/dsv-dap#SemanticDataSpecification.hasResource",
+      "type": [
+        "generalization"
+      ],
+      "iri": null,
+      "child": "https://w3id.org/dsv-dap#ApplicationProfile.hasSpecification",
+      "parent": "https://w3id.org/dsv-dap#SemanticDataSpecification.hasResource"
+    },
+    "https://w3id.org/dsv-dap#TermProfile.externalDocumentation": {
+      "ends": [
+        {
+          "iri": null,
+          "concept": "https://w3id.org/dsv-dap#TermProfile",
+          "cardinality": null,
+          "tags": [],
+          "name": {},
+          "nameFromProfiled": null,
+          "nameProperty": null,
+          "description": {},
+          "descriptionFromProfiled": null,
+          "descriptionProperty": null,
+          "profiling": [],
+          "usageNote": {},
+          "usageNoteFromProfiled": null,
+          "externalDocumentationUrl": null
+        },
+        {
+          "iri": "https://w3id.org/dsv-dap#TermProfile.externalDocumentation",
+          "concept": "https://w3id.org/dsv-dap#Term",
+          "cardinality": [
+            0,
+            1
+          ],
+          "tags": [],
+          "name": {},
+          "nameFromProfiled": "https://w3id.org/dsv#externalDocumentation",
+          "nameProperty": "http://www.w3.org/2004/02/skos/core#prefLabel",
+          "description": {},
+          "descriptionFromProfiled": "https://w3id.org/dsv#externalDocumentation",
+          "descriptionProperty": "http://www.w3.org/2004/02/skos/core#definition",
+          "profiling": [
+            "https://w3id.org/dsv#externalDocumentation"
+          ],
+          "usageNote": {},
+          "usageNoteFromProfiled": null,
+          "externalDocumentationUrl": null
+        }
+      ],
+      "id": "https://w3id.org/dsv-dap#TermProfile.externalDocumentation",
+      "type": [
+        "relationship-profile"
+      ]
+    },
+    "https://w3id.org/dsv-dap#Vocabulary.hasSpecification": {
+      "ends": [
+        {
+          "iri": null,
+          "concept": "https://w3id.org/dsv-dap#Vocabulary",
+          "cardinality": null,
+          "tags": [],
+          "name": {},
+          "nameFromProfiled": null,
+          "nameProperty": null,
+          "description": {},
+          "descriptionFromProfiled": null,
+          "descriptionProperty": null,
+          "profiling": [],
+          "usageNote": {},
+          "usageNoteFromProfiled": null,
+          "externalDocumentationUrl": null
+        },
+        {
+          "iri": "https://w3id.org/dsv-dap#Vocabulary.hasSpecification",
+          "concept": "https://w3id.org/dsv-dap#VocabularySpecificationDocument",
+          "cardinality": [
+            1,
+            null
+          ],
+          "tags": [],
+          "name": {
+            "en": "has specification"
+          },
+          "nameFromProfiled": null,
+          "nameProperty": null,
+          "description": {},
+          "descriptionFromProfiled": "http://www.w3.org/ns/dx/prof/hasResource",
+          "descriptionProperty": "http://www.w3.org/2004/02/skos/core#definition",
+          "profiling": [
+            "http://www.w3.org/ns/dx/prof/hasResource"
+          ],
+          "usageNote": {},
+          "usageNoteFromProfiled": null,
+          "externalDocumentationUrl": null
+        }
+      ],
+      "id": "https://w3id.org/dsv-dap#Vocabulary.hasSpecification",
+      "type": [
+        "relationship-profile"
+      ]
+    },
+    "https://dataspecer.com/semantic-models/generalization?fromIri=https://w3id.org/dsv-dap#Vocabulary.hasSpecification&toIri=https://w3id.org/dsv-dap#SemanticDataSpecification.hasResource": {
+      "id": "https://dataspecer.com/semantic-models/generalization?fromIri=https://w3id.org/dsv-dap#Vocabulary.hasSpecification&toIri=https://w3id.org/dsv-dap#SemanticDataSpecification.hasResource",
+      "type": [
+        "generalization"
+      ],
+      "iri": null,
+      "child": "https://w3id.org/dsv-dap#Vocabulary.hasSpecification",
+      "parent": "https://w3id.org/dsv-dap#SemanticDataSpecification.hasResource"
+    },
+    "https://w3id.org/dsv-dap#SemanticDataSpecification.hasResource": {
+      "ends": [
+        {
+          "iri": null,
+          "concept": "https://w3id.org/dsv-dap#SemanticDataSpecification",
+          "cardinality": null,
+          "tags": [],
+          "name": {},
+          "nameFromProfiled": null,
+          "nameProperty": null,
+          "description": {},
+          "descriptionFromProfiled": null,
+          "descriptionProperty": null,
+          "profiling": [],
+          "usageNote": {},
+          "usageNoteFromProfiled": null,
+          "externalDocumentationUrl": null
+        },
+        {
+          "iri": "https://w3id.org/dsv-dap#SemanticDataSpecification.hasResource",
+          "concept": "https://w3id.org/dsv-dap#ResourceDescriptor",
+          "cardinality": [
+            0,
+            null
+          ],
+          "tags": [],
+          "name": {},
+          "nameFromProfiled": "http://www.w3.org/ns/dx/prof/hasResource",
+          "nameProperty": "http://www.w3.org/2004/02/skos/core#prefLabel",
+          "description": {},
+          "descriptionFromProfiled": "http://www.w3.org/ns/dx/prof/hasResource",
+          "descriptionProperty": "http://www.w3.org/2004/02/skos/core#definition",
+          "profiling": [
+            "http://www.w3.org/ns/dx/prof/hasResource"
+          ],
+          "usageNote": {},
+          "usageNoteFromProfiled": null,
+          "externalDocumentationUrl": null
+        }
+      ],
+      "id": "https://w3id.org/dsv-dap#SemanticDataSpecification.hasResource",
+      "type": [
+        "relationship-profile"
+      ]
+    },
+    "https://w3id.org/dsv-dap#ApplicationProfile.isProfileOf": {
+      "ends": [
+        {
+          "iri": null,
+          "concept": "https://w3id.org/dsv-dap#SemanticDataSpecification",
+          "cardinality": null,
+          "tags": [],
+          "name": {},
+          "nameFromProfiled": null,
+          "nameProperty": null,
+          "description": {},
+          "descriptionFromProfiled": null,
+          "descriptionProperty": null,
+          "profiling": [],
+          "usageNote": {},
+          "usageNoteFromProfiled": null,
+          "externalDocumentationUrl": null
+        },
+        {
+          "iri": "https://w3id.org/dsv-dap#ApplicationProfile.isProfileOf",
+          "concept": "https://w3id.org/dsv-dap#SemanticDataSpecification",
+          "cardinality": [
+            0,
+            null
+          ],
+          "tags": [],
+          "name": {},
+          "nameFromProfiled": "http://www.w3.org/ns/dx/prof/isProfileOf",
+          "nameProperty": "http://www.w3.org/2004/02/skos/core#prefLabel",
+          "description": {},
+          "descriptionFromProfiled": "http://www.w3.org/ns/dx/prof/isProfileOf",
+          "descriptionProperty": "http://www.w3.org/2004/02/skos/core#definition",
+          "profiling": [
+            "http://www.w3.org/ns/dx/prof/isProfileOf"
+          ],
+          "usageNote": {},
+          "usageNoteFromProfiled": null,
+          "externalDocumentationUrl": null
+        }
+      ],
+      "id": "https://w3id.org/dsv-dap#ApplicationProfile.isProfileOf",
+      "type": [
+        "relationship-profile"
+      ]
+    },
+    "https://w3id.org/dsv-dap#ResourceDescriptor.hasArtifact": {
+      "ends": [
+        {
+          "iri": null,
+          "concept": "https://w3id.org/dsv-dap#ResourceDescriptor",
+          "cardinality": null,
+          "tags": [],
+          "name": {},
+          "nameFromProfiled": null,
+          "nameProperty": null,
+          "description": {},
+          "descriptionFromProfiled": null,
+          "descriptionProperty": null,
+          "profiling": [],
+          "usageNote": {},
+          "usageNoteFromProfiled": null,
+          "externalDocumentationUrl": null
+        },
+        {
+          "iri": "https://w3id.org/dsv-dap#ResourceDescriptor.hasArtifact",
+          "concept": "https://w3id.org/dsv-dap#Term",
+          "cardinality": [
+            1,
+            1
+          ],
+          "tags": [],
+          "name": {},
+          "nameFromProfiled": "http://www.w3.org/ns/dx/prof/hasArtifact",
+          "nameProperty": "http://www.w3.org/2004/02/skos/core#prefLabel",
+          "description": {},
+          "descriptionFromProfiled": "http://www.w3.org/ns/dx/prof/hasArtifact",
+          "descriptionProperty": "http://www.w3.org/2004/02/skos/core#definition",
+          "profiling": [
+            "http://www.w3.org/ns/dx/prof/hasArtifact"
+          ],
+          "usageNote": {},
+          "usageNoteFromProfiled": null,
+          "externalDocumentationUrl": null
+        }
+      ],
+      "id": "https://w3id.org/dsv-dap#ResourceDescriptor.hasArtifact",
+      "type": [
+        "relationship-profile"
+      ]
+    },
+    "https://w3id.org/dsv-dap#ResourceDescriptor.hasRole": {
+      "ends": [
+        {
+          "iri": null,
+          "concept": "https://w3id.org/dsv-dap#ResourceDescriptor",
+          "cardinality": null,
+          "tags": [],
+          "name": {},
+          "nameFromProfiled": null,
+          "nameProperty": null,
+          "description": {},
+          "descriptionFromProfiled": null,
+          "descriptionProperty": null,
+          "profiling": [],
+          "usageNote": {},
+          "usageNoteFromProfiled": null,
+          "externalDocumentationUrl": null
+        },
+        {
+          "iri": "https://w3id.org/dsv-dap#ResourceDescriptor.hasRole",
+          "concept": "https://w3id.org/dsv-dap#ResourceRole",
+          "cardinality": [
+            0,
+            1
+          ],
+          "tags": [],
+          "name": {},
+          "nameFromProfiled": "http://www.w3.org/ns/dx/prof/hasRole",
+          "nameProperty": "http://www.w3.org/2004/02/skos/core#prefLabel",
+          "description": {},
+          "descriptionFromProfiled": "http://www.w3.org/ns/dx/prof/hasRole",
+          "descriptionProperty": "http://www.w3.org/2004/02/skos/core#definition",
+          "profiling": [
+            "http://www.w3.org/ns/dx/prof/hasRole"
+          ],
+          "usageNote": {},
+          "usageNoteFromProfiled": null,
+          "externalDocumentationUrl": null
+        }
+      ],
+      "id": "https://w3id.org/dsv-dap#ResourceDescriptor.hasRole",
+      "type": [
+        "relationship-profile"
+      ]
+    },
+    "https://w3id.org/dsv-dap#ResourceDescriptor.format": {
+      "ends": [
+        {
+          "iri": null,
+          "concept": "https://w3id.org/dsv-dap#ResourceDescriptor",
+          "cardinality": null,
+          "tags": [],
+          "name": {},
+          "nameFromProfiled": null,
+          "nameProperty": null,
+          "description": {},
+          "descriptionFromProfiled": null,
+          "descriptionProperty": null,
+          "profiling": [],
+          "usageNote": {},
+          "usageNoteFromProfiled": null,
+          "externalDocumentationUrl": null
+        },
+        {
+          "iri": "https://w3id.org/dsv-dap#ResourceDescriptor.format",
+          "concept": "https://w3id.org/dsv-dap#Format",
+          "cardinality": [
+            0,
+            1
+          ],
+          "tags": [],
+          "name": {
+            "en": "format"
+          },
+          "nameFromProfiled": null,
+          "nameProperty": null,
+          "description": {},
+          "descriptionFromProfiled": "http://purl.org/dc/terms/format",
+          "descriptionProperty": "http://www.w3.org/2004/02/skos/core#definition",
+          "profiling": [
+            "http://purl.org/dc/terms/format"
+          ],
+          "usageNote": {},
+          "usageNoteFromProfiled": null,
+          "externalDocumentationUrl": null
+        }
+      ],
+      "id": "https://w3id.org/dsv-dap#ResourceDescriptor.format",
+      "type": [
+        "relationship-profile"
+      ]
+    },
+    "https://w3id.org/dsv-dap#ResourceDescriptor.conformsTo": {
+      "ends": [
+        {
+          "iri": null,
+          "concept": "https://w3id.org/dsv-dap#ResourceDescriptor",
+          "cardinality": null,
+          "tags": [],
+          "name": {},
+          "nameFromProfiled": null,
+          "nameProperty": null,
+          "description": {},
+          "descriptionFromProfiled": null,
+          "descriptionProperty": null,
+          "profiling": [],
+          "usageNote": {},
+          "usageNoteFromProfiled": null,
+          "externalDocumentationUrl": null
+        },
+        {
+          "iri": "https://w3id.org/dsv-dap#ResourceDescriptor.conformsTo",
+          "concept": "https://w3id.org/dsv-dap#ApplicationProfile",
+          "cardinality": [
+            0,
+            null
+          ],
+          "tags": [],
+          "name": {
+            "en": "conforms To"
+          },
+          "nameFromProfiled": null,
+          "nameProperty": null,
+          "description": {},
+          "descriptionFromProfiled": "http://purl.org/dc/terms/conformsTo",
+          "descriptionProperty": "http://www.w3.org/2004/02/skos/core#definition",
+          "profiling": [
+            "http://purl.org/dc/terms/conformsTo"
+          ],
+          "usageNote": {},
+          "usageNoteFromProfiled": null,
+          "externalDocumentationUrl": null
+        }
+      ],
+      "id": "https://w3id.org/dsv-dap#ResourceDescriptor.conformsTo",
+      "type": [
+        "relationship-profile"
+      ]
+    },
+    "https://w3id.org/dsv-dap#Class.subclassof": {
+      "ends": [
+        {
+          "iri": null,
+          "concept": "https://w3id.org/dsv-dap#Class",
+          "cardinality": null,
+          "tags": [],
+          "name": {},
+          "nameFromProfiled": null,
+          "nameProperty": null,
+          "description": {},
+          "descriptionFromProfiled": null,
+          "descriptionProperty": null,
+          "profiling": [],
+          "usageNote": {},
+          "usageNoteFromProfiled": null,
+          "externalDocumentationUrl": null
+        },
+        {
+          "iri": "https://w3id.org/dsv-dap#Class.subclassof",
+          "concept": "https://w3id.org/dsv-dap#Class",
+          "cardinality": [
+            0,
+            null
+          ],
+          "tags": [],
+          "name": {},
+          "nameFromProfiled": "http://www.w3.org/2000/01/rdf-schema#subClassOf",
+          "nameProperty": "http://www.w3.org/2004/02/skos/core#prefLabel",
+          "description": {},
+          "descriptionFromProfiled": "http://www.w3.org/2000/01/rdf-schema#subClassOf",
+          "descriptionProperty": "http://www.w3.org/2004/02/skos/core#definition",
+          "profiling": [
+            "http://www.w3.org/2000/01/rdf-schema#subClassOf"
+          ],
+          "usageNote": {},
+          "usageNoteFromProfiled": null,
+          "externalDocumentationUrl": null
+        }
+      ],
+      "id": "https://w3id.org/dsv-dap#Class.subclassof",
+      "type": [
+        "relationship-profile"
+      ]
+    },
+    "https://w3id.org/dsv-dap#Property.subpropertyof": {
+      "ends": [
+        {
+          "iri": null,
+          "concept": "https://w3id.org/dsv-dap#Property",
+          "cardinality": null,
+          "tags": [],
+          "name": {},
+          "nameFromProfiled": null,
+          "nameProperty": null,
+          "description": {},
+          "descriptionFromProfiled": null,
+          "descriptionProperty": null,
+          "profiling": [],
+          "usageNote": {},
+          "usageNoteFromProfiled": null,
+          "externalDocumentationUrl": null
+        },
+        {
+          "iri": "https://w3id.org/dsv-dap#Property.subpropertyof",
+          "concept": "https://w3id.org/dsv-dap#Property",
+          "cardinality": [
+            0,
+            null
+          ],
+          "tags": [],
+          "name": {},
+          "nameFromProfiled": "http://www.w3.org/2000/01/rdf-schema#subPropertyOf",
+          "nameProperty": "http://www.w3.org/2004/02/skos/core#prefLabel",
+          "description": {},
+          "descriptionFromProfiled": "http://www.w3.org/2000/01/rdf-schema#subPropertyOf",
+          "descriptionProperty": "http://www.w3.org/2004/02/skos/core#definition",
+          "profiling": [
+            "http://www.w3.org/2000/01/rdf-schema#subPropertyOf"
+          ],
+          "usageNote": {},
+          "usageNoteFromProfiled": null,
+          "externalDocumentationUrl": null
+        }
+      ],
+      "id": "https://w3id.org/dsv-dap#Property.subpropertyof",
+      "type": [
+        "relationship-profile"
+      ]
+    },
+    "https://w3id.org/dsv-dap#Property.domain": {
+      "ends": [
+        {
+          "iri": null,
+          "concept": "https://w3id.org/dsv-dap#Property",
+          "cardinality": null,
+          "tags": [],
+          "name": {},
+          "nameFromProfiled": null,
+          "nameProperty": null,
+          "description": {},
+          "descriptionFromProfiled": null,
+          "descriptionProperty": null,
+          "profiling": [],
+          "usageNote": {},
+          "usageNoteFromProfiled": null,
+          "externalDocumentationUrl": null
+        },
+        {
+          "iri": "https://w3id.org/dsv-dap#Property.domain",
+          "concept": "https://w3id.org/dsv-dap#Class",
+          "cardinality": [
+            0,
+            1
+          ],
+          "tags": [],
+          "name": {},
+          "nameFromProfiled": "http://www.w3.org/2000/01/rdf-schema#domain",
+          "nameProperty": "http://www.w3.org/2004/02/skos/core#prefLabel",
+          "description": {},
+          "descriptionFromProfiled": "http://www.w3.org/2000/01/rdf-schema#domain",
+          "descriptionProperty": "http://www.w3.org/2004/02/skos/core#definition",
+          "profiling": [
+            "http://www.w3.org/2000/01/rdf-schema#domain"
+          ],
+          "usageNote": {},
+          "usageNoteFromProfiled": null,
+          "externalDocumentationUrl": null
+        }
+      ],
+      "id": "https://w3id.org/dsv-dap#Property.domain",
+      "type": [
+        "relationship-profile"
+      ]
+    },
+    "https://w3id.org/dsv-dap#Objectproperty.range": {
+      "ends": [
+        {
+          "iri": null,
+          "concept": "https://w3id.org/dsv-dap#ObjectProperty",
+          "cardinality": null,
+          "tags": [],
+          "name": {},
+          "nameFromProfiled": null,
+          "nameProperty": null,
+          "description": {},
+          "descriptionFromProfiled": null,
+          "descriptionProperty": null,
+          "profiling": [],
+          "usageNote": {},
+          "usageNoteFromProfiled": null,
+          "externalDocumentationUrl": null
+        },
+        {
+          "iri": "https://w3id.org/dsv-dap#Objectproperty.range",
+          "concept": "https://w3id.org/dsv-dap#Class",
+          "cardinality": [
+            0,
+            1
+          ],
+          "tags": [],
+          "name": {},
+          "nameFromProfiled": "http://www.w3.org/2000/01/rdf-schema#range",
+          "nameProperty": "http://www.w3.org/2004/02/skos/core#prefLabel",
+          "description": {},
+          "descriptionFromProfiled": "http://www.w3.org/2000/01/rdf-schema#range",
+          "descriptionProperty": "http://www.w3.org/2004/02/skos/core#definition",
+          "profiling": [
+            "http://www.w3.org/2000/01/rdf-schema#range"
+          ],
+          "usageNote": {},
+          "usageNoteFromProfiled": null,
+          "externalDocumentationUrl": null
+        }
+      ],
+      "id": "https://w3id.org/dsv-dap#Objectproperty.range",
+      "type": [
+        "relationship-profile"
+      ]
+    },
+    "https://w3id.org/dsv-dap#Datatypeproperty.range": {
+      "ends": [
+        {
+          "iri": null,
+          "concept": "https://w3id.org/dsv-dap#DatatypeProperty",
+          "cardinality": null,
+          "tags": [],
+          "name": {},
+          "nameFromProfiled": null,
+          "nameProperty": null,
+          "description": {},
+          "descriptionFromProfiled": null,
+          "descriptionProperty": null,
+          "profiling": [],
+          "usageNote": {},
+          "usageNoteFromProfiled": null,
+          "externalDocumentationUrl": null
+        },
+        {
+          "iri": "https://w3id.org/dsv-dap#Datatypeproperty.range",
+          "concept": "https://w3id.org/dsv-dap#Datatype",
+          "cardinality": [
+            0,
+            1
+          ],
+          "tags": [],
+          "name": {},
+          "nameFromProfiled": "http://www.w3.org/2000/01/rdf-schema#range",
+          "nameProperty": "http://www.w3.org/2004/02/skos/core#prefLabel",
+          "description": {},
+          "descriptionFromProfiled": "http://www.w3.org/2000/01/rdf-schema#range",
+          "descriptionProperty": "http://www.w3.org/2004/02/skos/core#definition",
+          "profiling": [
+            "http://www.w3.org/2000/01/rdf-schema#range"
+          ],
+          "usageNote": {},
+          "usageNoteFromProfiled": null,
+          "externalDocumentationUrl": null
+        }
+      ],
+      "id": "https://w3id.org/dsv-dap#Datatypeproperty.range",
+      "type": [
+        "relationship-profile"
+      ]
+    },
+    "https://w3id.org/dsv-dap#PropertyValueReuse.reusedAsProperty": {
+      "ends": [
+        {
+          "iri": null,
+          "concept": "https://w3id.org/dsv-dap#PropertyValueReuse",
+          "cardinality": null,
+          "tags": [],
+          "name": {},
+          "nameFromProfiled": null,
+          "nameProperty": null,
+          "description": {},
+          "descriptionFromProfiled": null,
+          "descriptionProperty": null,
+          "profiling": [],
+          "usageNote": {},
+          "usageNoteFromProfiled": null,
+          "externalDocumentationUrl": null
+        },
+        {
+          "iri": "https://w3id.org/dsv-dap#PropertyValueReuse.reusedAsProperty",
+          "concept": "https://w3id.org/dsv-dap#Property",
+          "cardinality": [
+            1,
+            1
+          ],
+          "tags": [],
+          "name": {},
+          "nameFromProfiled": "https://w3id.org/dsv#reusedAsProperty",
+          "nameProperty": "http://www.w3.org/2004/02/skos/core#prefLabel",
+          "description": {},
+          "descriptionFromProfiled": "https://w3id.org/dsv#reusedAsProperty",
+          "descriptionProperty": "http://www.w3.org/2004/02/skos/core#definition",
+          "profiling": [
+            "https://w3id.org/dsv#reusedAsProperty"
+          ],
+          "usageNote": {
+            "en": "This is expected to be one of skos:prefLabel for preferred label, skos:definition for definition, or skos:scopeNote for usage note."
+          },
+          "usageNoteFromProfiled": null,
+          "externalDocumentationUrl": null
+        }
+      ],
+      "id": "https://w3id.org/dsv-dap#PropertyValueReuse.reusedAsProperty",
+      "type": [
+        "relationship-profile"
+      ]
+    }
+  },
+  "baseIri": "https://w3id.org/dsv-dap#"
+}

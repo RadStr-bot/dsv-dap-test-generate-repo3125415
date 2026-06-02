@@ -1,0 +1,482 @@
+{
+  "operations": [],
+  "resources": {
+    "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document": {
+      "dataPsmHumanDescription": {
+        "en": "Data structure for Application Profile Specification Document. An Application Profile Specification Document contains human-readable version of an Application Profile.",
+        "cs": "Datová struktura pro Application Profile Specification Document. An Application Profile Specification Document contains human-readable version of an Application Profile."
+      },
+      "dataPsmHumanLabel": {
+        "en": "Application Profile Specification Document",
+        "cs": "Application Profile Specification Document"
+      },
+      "dataPsmParts": [
+        "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/class-1746615432136-890d-5bc3-b65b",
+        "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/class-1746615442512-e934-375c-b7f0",
+        "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/associationEnd-1746615442543-b39d-3824-a803",
+        "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/attribute-1746615470549-4549-b58a-90c5",
+        "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/attribute-1746615470586-355b-c1c7-96af",
+        "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/attribute-1746615553904-7bb8-6f94-97a7",
+        "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/attribute-1746615553946-6797-8ae5-853b",
+        "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/attribute-1746615553983-4e38-c935-9289",
+        "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/class-1746615569691-5c16-d869-b52e",
+        "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/associationEnd-1746615569726-1689-ac37-99b8",
+        "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/class-1746615576149-a446-a437-874b",
+        "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/associationEnd-1746615576183-be4a-19c4-8e83",
+        "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/class-1746616313117-02d7-d2f8-90a3",
+        "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/associationEnd-1746616313156-a530-2443-a8a9",
+        "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/class-1746616313199-9d40-3952-a736",
+        "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/associationEnd-1746616313236-3ccd-f30b-814a",
+        "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/class-1746616313276-b4f7-6012-99b6",
+        "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/associationEnd-1746616313323-254c-7a1c-a4fa",
+        "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/class-1746616313372-27eb-3a50-bc60",
+        "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/associationEnd-1746616313424-e26e-a704-9a8b",
+        "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/class-1746616324841-ca42-ab47-a0a6",
+        "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/associationEnd-1746616324889-a674-1499-8321",
+        "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/class-1746616324937-db64-8fe8-b298",
+        "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/associationEnd-1746616324978-2d2c-939b-9248",
+        "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/class-1746616325035-7611-da28-bddd",
+        "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/associationEnd-1746616325081-f9be-0f32-ae60",
+        "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/class-1746616325129-1ac8-bd54-896e",
+        "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/associationEnd-1746616325172-254d-0949-8a2f",
+        "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/attribute-1746794659583-cad2-5e01-a06f",
+        "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/class-1746794659670-4d6f-3773-a977",
+        "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/associationEnd-1746794659759-4492-bcfa-948c"
+      ],
+      "dataPsmRoots": [
+        "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/class-1746615432136-890d-5bc3-b65b"
+      ],
+      "dataPsmTechnicalLabel": null,
+      "iri": "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document",
+      "jsonEnforceContext": "no",
+      "jsonLdDefinedPrefixes": {
+        "prof": "http://www.w3.org/ns/dx/prof/",
+        "role": "http://www.w3.org/ns/dx/prof/role/",
+        "dsv": "https://w3id.org/dsv#",
+        "owl": "http://www.w3.org/2002/07/owl#",
+        "adms": "http://www.w3.org/ns/adms#",
+        "filetype": "http://publications.europa.eu/resource/authority/file-type/"
+      },
+      "types": [
+        "https://ofn.gov.cz/slovník/psm/Schema"
+      ]
+    },
+    "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/class-1746615432136-890d-5bc3-b65b": {
+      "dataPsmHumanDescription": null,
+      "dataPsmHumanLabel": null,
+      "dataPsmParts": [
+        "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/attribute-1746615470549-4549-b58a-90c5",
+        "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/attribute-1746615470586-355b-c1c7-96af",
+        "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/associationEnd-1746616313156-a530-2443-a8a9",
+        "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/associationEnd-1746616313236-3ccd-f30b-814a",
+        "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/associationEnd-1746616313323-254c-7a1c-a4fa",
+        "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/associationEnd-1746616313424-e26e-a704-9a8b",
+        "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/associationEnd-1746615442543-b39d-3824-a803"
+      ],
+      "dataPsmTechnicalLabel": "application_profile_specification_document",
+      "iri": "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/class-1746615432136-890d-5bc3-b65b",
+      "types": [
+        "https://ofn.gov.cz/slovník/psm/Class"
+      ],
+      "dataPsmExtends": [],
+      "dataPsmInterpretation": "https://w3id.org/dsv-dap#ApplicationProfileSpecificationDocument",
+      "dataPsmIsClosed": null,
+      "instancesSpecifyTypes": "NEVER"
+    },
+    "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/class-1746615442512-e934-375c-b7f0": {
+      "dataPsmHumanDescription": null,
+      "dataPsmHumanLabel": null,
+      "dataPsmParts": [
+        "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/attribute-1746615553904-7bb8-6f94-97a7",
+        "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/attribute-1746615553946-6797-8ae5-853b",
+        "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/attribute-1746615553983-4e38-c935-9289",
+        "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/associationEnd-1746615569726-1689-ac37-99b8",
+        "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/associationEnd-1746615576183-be4a-19c4-8e83"
+      ],
+      "dataPsmTechnicalLabel": "konceptuální_model",
+      "iri": "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/class-1746615442512-e934-375c-b7f0",
+      "types": [
+        "https://ofn.gov.cz/slovník/psm/Class"
+      ],
+      "dataPsmExtends": [],
+      "dataPsmInterpretation": "https://w3id.org/dsv-dap#ApplicationProfile",
+      "dataPsmIsClosed": null,
+      "instancesSpecifyTypes": "NEVER"
+    },
+    "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/associationEnd-1746615442543-b39d-3824-a803": {
+      "dataPsmHumanDescription": null,
+      "dataPsmHumanLabel": null,
+      "dataPsmTechnicalLabel": "inSpecificationOf",
+      "iri": "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/associationEnd-1746615442543-b39d-3824-a803",
+      "types": [
+        "https://ofn.gov.cz/slovník/psm/AssociationEnd"
+      ],
+      "dataPsmInterpretation": "https://w3id.org/dsv-dap#ApplicationProfile.hasSpecification",
+      "dataPsmIsDematerialize": null,
+      "dataPsmIsReverse": true,
+      "dataPsmPart": "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/class-1746615442512-e934-375c-b7f0"
+    },
+    "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/attribute-1746615470549-4549-b58a-90c5": {
+      "dataPsmHumanDescription": null,
+      "dataPsmHumanLabel": null,
+      "dataPsmTechnicalLabel": "title",
+      "iri": "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/attribute-1746615470549-4549-b58a-90c5",
+      "types": [
+        "https://ofn.gov.cz/slovník/psm/Attribute"
+      ],
+      "dataPsmInterpretation": "https://w3id.org/dsv-dap#DataSpecificationDocument.title",
+      "dataPsmDatatype": "https://ofn.gov.cz/zdroj/základní-datové-typy/2020-07-01/text"
+    },
+    "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/attribute-1746615470586-355b-c1c7-96af": {
+      "dataPsmHumanDescription": null,
+      "dataPsmHumanLabel": null,
+      "dataPsmTechnicalLabel": "description",
+      "iri": "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/attribute-1746615470586-355b-c1c7-96af",
+      "types": [
+        "https://ofn.gov.cz/slovník/psm/Attribute"
+      ],
+      "dataPsmInterpretation": "https://w3id.org/dsv-dap#DataSpecificationDocument.description",
+      "dataPsmDatatype": "https://ofn.gov.cz/zdroj/základní-datové-typy/2020-07-01/text"
+    },
+    "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/attribute-1746615553904-7bb8-6f94-97a7": {
+      "dataPsmHumanDescription": null,
+      "dataPsmHumanLabel": null,
+      "dataPsmTechnicalLabel": "title",
+      "iri": "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/attribute-1746615553904-7bb8-6f94-97a7",
+      "types": [
+        "https://ofn.gov.cz/slovník/psm/Attribute"
+      ],
+      "dataPsmInterpretation": "https://w3id.org/dsv-dap#SemanticDataSpecification.title",
+      "dataPsmDatatype": "https://ofn.gov.cz/zdroj/základní-datové-typy/2020-07-01/text"
+    },
+    "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/attribute-1746615553946-6797-8ae5-853b": {
+      "dataPsmHumanDescription": null,
+      "dataPsmHumanLabel": null,
+      "dataPsmTechnicalLabel": "description",
+      "iri": "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/attribute-1746615553946-6797-8ae5-853b",
+      "types": [
+        "https://ofn.gov.cz/slovník/psm/Attribute"
+      ],
+      "dataPsmInterpretation": "https://w3id.org/dsv-dap#SemanticDataSpecification.description",
+      "dataPsmDatatype": "https://ofn.gov.cz/zdroj/základní-datové-typy/2020-07-01/text"
+    },
+    "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/attribute-1746615553983-4e38-c935-9289": {
+      "dataPsmHumanDescription": null,
+      "dataPsmHumanLabel": null,
+      "dataPsmTechnicalLabel": "hasToken",
+      "iri": "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/attribute-1746615553983-4e38-c935-9289",
+      "types": [
+        "https://ofn.gov.cz/slovník/psm/Attribute"
+      ],
+      "dataPsmInterpretation": "https://w3id.org/dsv-dap#SemanticDataSpecification.hasToken",
+      "dataPsmDatatype": "http://www.w3.org/2001/XMLSchema#token"
+    },
+    "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/class-1746615569691-5c16-d869-b52e": {
+      "dataPsmHumanDescription": null,
+      "dataPsmHumanLabel": null,
+      "dataPsmParts": [
+        "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/attribute-1746794659583-cad2-5e01-a06f",
+        "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/associationEnd-1746794659759-4492-bcfa-948c"
+      ],
+      "dataPsmTechnicalLabel": "semantic_data_specification",
+      "iri": "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/class-1746615569691-5c16-d869-b52e",
+      "types": [
+        "https://ofn.gov.cz/slovník/psm/Class"
+      ],
+      "dataPsmExtends": [],
+      "dataPsmInterpretation": "https://w3id.org/dsv-dap#SemanticDataSpecification",
+      "dataPsmIsClosed": null,
+      "instancesSpecifyTypes": "NEVER"
+    },
+    "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/associationEnd-1746615569726-1689-ac37-99b8": {
+      "dataPsmHumanDescription": null,
+      "dataPsmHumanLabel": null,
+      "dataPsmTechnicalLabel": "isProfileOf",
+      "iri": "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/associationEnd-1746615569726-1689-ac37-99b8",
+      "types": [
+        "https://ofn.gov.cz/slovník/psm/AssociationEnd"
+      ],
+      "dataPsmInterpretation": "https://w3id.org/dsv-dap#ApplicationProfile.isProfileOf",
+      "dataPsmIsDematerialize": null,
+      "dataPsmIsReverse": false,
+      "dataPsmPart": "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/class-1746615569691-5c16-d869-b52e"
+    },
+    "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/class-1746615576149-a446-a437-874b": {
+      "dataPsmHumanDescription": null,
+      "dataPsmHumanLabel": null,
+      "dataPsmParts": [
+        "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/associationEnd-1746616324889-a674-1499-8321",
+        "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/associationEnd-1746616324978-2d2c-939b-9248",
+        "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/associationEnd-1746616325081-f9be-0f32-ae60",
+        "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/associationEnd-1746616325172-254d-0949-8a2f"
+      ],
+      "dataPsmTechnicalLabel": "resource_descriptor",
+      "iri": "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/class-1746615576149-a446-a437-874b",
+      "types": [
+        "https://ofn.gov.cz/slovník/psm/Class"
+      ],
+      "dataPsmExtends": [],
+      "dataPsmInterpretation": "https://w3id.org/dsv-dap#ResourceDescriptor",
+      "dataPsmIsClosed": null,
+      "instancesSpecifyTypes": "NEVER"
+    },
+    "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/associationEnd-1746615576183-be4a-19c4-8e83": {
+      "dataPsmHumanDescription": null,
+      "dataPsmHumanLabel": null,
+      "dataPsmTechnicalLabel": "hasResource",
+      "iri": "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/associationEnd-1746615576183-be4a-19c4-8e83",
+      "types": [
+        "https://ofn.gov.cz/slovník/psm/AssociationEnd"
+      ],
+      "dataPsmInterpretation": "https://w3id.org/dsv-dap#SemanticDataSpecification.hasResource",
+      "dataPsmIsDematerialize": null,
+      "dataPsmIsReverse": false,
+      "dataPsmPart": "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/class-1746615576149-a446-a437-874b"
+    },
+    "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/class-1746616313117-02d7-d2f8-90a3": {
+      "dataPsmHumanDescription": null,
+      "dataPsmHumanLabel": null,
+      "dataPsmParts": [],
+      "dataPsmTechnicalLabel": "konceptuální_model",
+      "iri": "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/class-1746616313117-02d7-d2f8-90a3",
+      "types": [
+        "https://ofn.gov.cz/slovník/psm/Class"
+      ],
+      "dataPsmExtends": [],
+      "dataPsmInterpretation": "https://w3id.org/dsv-dap#ApplicationProfile",
+      "dataPsmIsClosed": null
+    },
+    "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/associationEnd-1746616313156-a530-2443-a8a9": {
+      "dataPsmHumanDescription": null,
+      "dataPsmHumanLabel": null,
+      "dataPsmTechnicalLabel": "conformsTo",
+      "iri": "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/associationEnd-1746616313156-a530-2443-a8a9",
+      "types": [
+        "https://ofn.gov.cz/slovník/psm/AssociationEnd"
+      ],
+      "dataPsmInterpretation": "https://w3id.org/dsv-dap#ResourceDescriptor.conformsTo",
+      "dataPsmIsDematerialize": null,
+      "dataPsmIsReverse": false,
+      "dataPsmPart": "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/class-1746616313117-02d7-d2f8-90a3"
+    },
+    "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/class-1746616313199-9d40-3952-a736": {
+      "dataPsmHumanDescription": null,
+      "dataPsmHumanLabel": null,
+      "dataPsmParts": [],
+      "dataPsmTechnicalLabel": "format",
+      "iri": "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/class-1746616313199-9d40-3952-a736",
+      "types": [
+        "https://ofn.gov.cz/slovník/psm/Class"
+      ],
+      "dataPsmExtends": [],
+      "dataPsmInterpretation": "https://w3id.org/dsv-dap#Format",
+      "dataPsmIsClosed": null
+    },
+    "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/associationEnd-1746616313236-3ccd-f30b-814a": {
+      "dataPsmHumanDescription": null,
+      "dataPsmHumanLabel": null,
+      "dataPsmTechnicalLabel": "format",
+      "iri": "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/associationEnd-1746616313236-3ccd-f30b-814a",
+      "types": [
+        "https://ofn.gov.cz/slovník/psm/AssociationEnd"
+      ],
+      "dataPsmInterpretation": "https://w3id.org/dsv-dap#ResourceDescriptor.format",
+      "dataPsmIsDematerialize": null,
+      "dataPsmIsReverse": false,
+      "dataPsmPart": "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/class-1746616313199-9d40-3952-a736"
+    },
+    "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/class-1746616313276-b4f7-6012-99b6": {
+      "dataPsmHumanDescription": null,
+      "dataPsmHumanLabel": null,
+      "dataPsmParts": [],
+      "dataPsmTechnicalLabel": "resource_role",
+      "iri": "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/class-1746616313276-b4f7-6012-99b6",
+      "types": [
+        "https://ofn.gov.cz/slovník/psm/Class"
+      ],
+      "dataPsmExtends": [],
+      "dataPsmInterpretation": "https://w3id.org/dsv-dap#ResourceRole",
+      "dataPsmIsClosed": null
+    },
+    "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/associationEnd-1746616313323-254c-7a1c-a4fa": {
+      "dataPsmHumanDescription": null,
+      "dataPsmHumanLabel": null,
+      "dataPsmTechnicalLabel": "hasRole",
+      "iri": "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/associationEnd-1746616313323-254c-7a1c-a4fa",
+      "types": [
+        "https://ofn.gov.cz/slovník/psm/AssociationEnd"
+      ],
+      "dataPsmInterpretation": "https://w3id.org/dsv-dap#ResourceDescriptor.hasRole",
+      "dataPsmIsDematerialize": null,
+      "dataPsmIsReverse": false,
+      "dataPsmPart": "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/class-1746616313276-b4f7-6012-99b6"
+    },
+    "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/class-1746616313372-27eb-3a50-bc60": {
+      "dataPsmHumanDescription": null,
+      "dataPsmHumanLabel": null,
+      "dataPsmParts": [],
+      "dataPsmTechnicalLabel": "resource",
+      "iri": "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/class-1746616313372-27eb-3a50-bc60",
+      "types": [
+        "https://ofn.gov.cz/slovník/psm/Class"
+      ],
+      "dataPsmExtends": [],
+      "dataPsmInterpretation": "https://w3id.org/dsv-dap#Term",
+      "dataPsmIsClosed": null
+    },
+    "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/associationEnd-1746616313424-e26e-a704-9a8b": {
+      "dataPsmHumanDescription": null,
+      "dataPsmHumanLabel": null,
+      "dataPsmTechnicalLabel": "hasArtifact",
+      "iri": "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/associationEnd-1746616313424-e26e-a704-9a8b",
+      "types": [
+        "https://ofn.gov.cz/slovník/psm/AssociationEnd"
+      ],
+      "dataPsmInterpretation": "https://w3id.org/dsv-dap#ResourceDescriptor.hasArtifact",
+      "dataPsmIsDematerialize": null,
+      "dataPsmIsReverse": false,
+      "dataPsmPart": "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/class-1746616313372-27eb-3a50-bc60"
+    },
+    "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/class-1746616324841-ca42-ab47-a0a6": {
+      "dataPsmHumanDescription": null,
+      "dataPsmHumanLabel": null,
+      "dataPsmParts": [],
+      "dataPsmTechnicalLabel": "konceptuální_model",
+      "iri": "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/class-1746616324841-ca42-ab47-a0a6",
+      "types": [
+        "https://ofn.gov.cz/slovník/psm/Class"
+      ],
+      "dataPsmExtends": [],
+      "dataPsmInterpretation": "https://w3id.org/dsv-dap#ApplicationProfile",
+      "dataPsmIsClosed": null
+    },
+    "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/associationEnd-1746616324889-a674-1499-8321": {
+      "dataPsmHumanDescription": null,
+      "dataPsmHumanLabel": null,
+      "dataPsmTechnicalLabel": "conformsTo",
+      "iri": "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/associationEnd-1746616324889-a674-1499-8321",
+      "types": [
+        "https://ofn.gov.cz/slovník/psm/AssociationEnd"
+      ],
+      "dataPsmInterpretation": "https://w3id.org/dsv-dap#ResourceDescriptor.conformsTo",
+      "dataPsmIsDematerialize": null,
+      "dataPsmIsReverse": false,
+      "dataPsmPart": "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/class-1746616324841-ca42-ab47-a0a6"
+    },
+    "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/class-1746616324937-db64-8fe8-b298": {
+      "dataPsmHumanDescription": null,
+      "dataPsmHumanLabel": null,
+      "dataPsmParts": [],
+      "dataPsmTechnicalLabel": "format",
+      "iri": "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/class-1746616324937-db64-8fe8-b298",
+      "types": [
+        "https://ofn.gov.cz/slovník/psm/Class"
+      ],
+      "dataPsmExtends": [],
+      "dataPsmInterpretation": "https://w3id.org/dsv-dap#Format",
+      "dataPsmIsClosed": null
+    },
+    "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/associationEnd-1746616324978-2d2c-939b-9248": {
+      "dataPsmHumanDescription": null,
+      "dataPsmHumanLabel": null,
+      "dataPsmTechnicalLabel": "format",
+      "iri": "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/associationEnd-1746616324978-2d2c-939b-9248",
+      "types": [
+        "https://ofn.gov.cz/slovník/psm/AssociationEnd"
+      ],
+      "dataPsmInterpretation": "https://w3id.org/dsv-dap#ResourceDescriptor.format",
+      "dataPsmIsDematerialize": null,
+      "dataPsmIsReverse": false,
+      "dataPsmPart": "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/class-1746616324937-db64-8fe8-b298"
+    },
+    "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/class-1746616325035-7611-da28-bddd": {
+      "dataPsmHumanDescription": null,
+      "dataPsmHumanLabel": null,
+      "dataPsmParts": [],
+      "dataPsmTechnicalLabel": "resource_role",
+      "iri": "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/class-1746616325035-7611-da28-bddd",
+      "types": [
+        "https://ofn.gov.cz/slovník/psm/Class"
+      ],
+      "dataPsmExtends": [],
+      "dataPsmInterpretation": "https://w3id.org/dsv-dap#ResourceRole",
+      "dataPsmIsClosed": null
+    },
+    "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/associationEnd-1746616325081-f9be-0f32-ae60": {
+      "dataPsmHumanDescription": null,
+      "dataPsmHumanLabel": null,
+      "dataPsmTechnicalLabel": "hasRole",
+      "iri": "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/associationEnd-1746616325081-f9be-0f32-ae60",
+      "types": [
+        "https://ofn.gov.cz/slovník/psm/AssociationEnd"
+      ],
+      "dataPsmInterpretation": "https://w3id.org/dsv-dap#ResourceDescriptor.hasRole",
+      "dataPsmIsDematerialize": null,
+      "dataPsmIsReverse": false,
+      "dataPsmPart": "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/class-1746616325035-7611-da28-bddd"
+    },
+    "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/class-1746616325129-1ac8-bd54-896e": {
+      "dataPsmHumanDescription": null,
+      "dataPsmHumanLabel": null,
+      "dataPsmParts": [],
+      "dataPsmTechnicalLabel": "resource",
+      "iri": "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/class-1746616325129-1ac8-bd54-896e",
+      "types": [
+        "https://ofn.gov.cz/slovník/psm/Class"
+      ],
+      "dataPsmExtends": [],
+      "dataPsmInterpretation": "https://w3id.org/dsv-dap#Term",
+      "dataPsmIsClosed": null
+    },
+    "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/associationEnd-1746616325172-254d-0949-8a2f": {
+      "dataPsmHumanDescription": null,
+      "dataPsmHumanLabel": null,
+      "dataPsmTechnicalLabel": "hasArtifact",
+      "iri": "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/associationEnd-1746616325172-254d-0949-8a2f",
+      "types": [
+        "https://ofn.gov.cz/slovník/psm/AssociationEnd"
+      ],
+      "dataPsmInterpretation": "https://w3id.org/dsv-dap#ResourceDescriptor.hasArtifact",
+      "dataPsmIsDematerialize": null,
+      "dataPsmIsReverse": false,
+      "dataPsmPart": "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/class-1746616325129-1ac8-bd54-896e"
+    },
+    "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/attribute-1746794659583-cad2-5e01-a06f": {
+      "dataPsmHumanDescription": null,
+      "dataPsmHumanLabel": null,
+      "dataPsmTechnicalLabel": "title",
+      "iri": "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/attribute-1746794659583-cad2-5e01-a06f",
+      "types": [
+        "https://ofn.gov.cz/slovník/psm/Attribute"
+      ],
+      "dataPsmInterpretation": "https://w3id.org/dsv-dap#SemanticDataSpecification.title",
+      "dataPsmDatatype": "https://ofn.gov.cz/zdroj/základní-datové-typy/2020-07-01/text"
+    },
+    "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/class-1746794659670-4d6f-3773-a977": {
+      "dataPsmHumanDescription": null,
+      "dataPsmHumanLabel": null,
+      "dataPsmParts": [],
+      "dataPsmTechnicalLabel": "resourceDescriptor",
+      "iri": "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/class-1746794659670-4d6f-3773-a977",
+      "types": [
+        "https://ofn.gov.cz/slovník/psm/Class"
+      ],
+      "dataPsmExtends": [],
+      "dataPsmInterpretation": "https://w3id.org/dsv-dap#ResourceDescriptor",
+      "dataPsmIsClosed": null
+    },
+    "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/associationEnd-1746794659759-4492-bcfa-948c": {
+      "dataPsmHumanDescription": null,
+      "dataPsmHumanLabel": null,
+      "dataPsmTechnicalLabel": "hasResource",
+      "iri": "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/associationEnd-1746794659759-4492-bcfa-948c",
+      "types": [
+        "https://ofn.gov.cz/slovník/psm/AssociationEnd"
+      ],
+      "dataPsmInterpretation": "https://w3id.org/dsv-dap#SemanticDataSpecification.hasResource",
+      "dataPsmIsDematerialize": null,
+      "dataPsmIsReverse": false,
+      "dataPsmPart": "http://dataspecer.com/packages/local-root/8d68b272-158a-4e68-baeb-00811ab3c96d/application-profile-specification-document/class-1746794659670-4d6f-3773-a977"
+    }
+  }
+}
